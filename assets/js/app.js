@@ -1,6 +1,6 @@
-import { site } from './content.js?v=20261118-figures';
+import { site } from './content.js?v=20261201-mesh';
 import { setupNavigation } from './transition.js?v=20261014-parc';
-import { renderCV } from './cv.js?v=20261118-figures';
+import { renderCV } from './cv.js?v=20261201-mesh';
 import { startLaylaAge } from './cat-age.js?v=20261014-parc';
 
 let stopCatAge;
@@ -101,7 +101,7 @@ function renderResearch() {
     const detailsOnly = !isResearchPage && project.homeDetailsOnly;
     const destination = !isResearchPage && project.id && !project.linkToResource && !detailsOnly
       ? { url: `./research.html#${project.id}` }
-      : project.links?.find(resource => !resource.download);
+      : project.presentation ? { url: project.presentation } : project.links?.find(resource => !resource.download);
     copy.append(cardHeading(row, isResearchPage ? 'h2' : 'h3', project.title, destination), element('p', 'research-summary', project.summary));
     if (project.labs?.length) {
       const context = element('p', 'research-context');

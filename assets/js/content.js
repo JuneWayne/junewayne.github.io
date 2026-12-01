@@ -459,6 +459,7 @@ export const site = {
     },
     {
       "id": "mesh-transformers",
+      "presentation": "./mesh-slides.html",
       "image": "./assets/slides/mesh-transformers/image4.gif",
       "imageAlt": "Animated generation of triangular meshes in five categories: chair, table, airplane, bottle, and lamp. Extracted from slide 2 of the 3D transformer interpretation presentation.",
       "imageWidth": 1650,

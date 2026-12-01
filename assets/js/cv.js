@@ -1,4 +1,4 @@
-import { site } from './content.js?v=20261118-figures';
+import { site } from './content.js?v=20261201-mesh';
 
 function node(tag, className = '', text = '') {
   const result = document.createElement(tag);

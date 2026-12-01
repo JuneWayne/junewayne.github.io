@@ -654,14 +654,14 @@ test('PARC viewer provides all 83 rendered backgrounds and 134 animated figures'
 test('ongoing research cards show current resources and the standalone deck works', async ({ page, request }) => {
   for (const path of ['/', '/research.html']) {
     await page.goto(path);
-    await expect(page.locator('#mesh-transformers .card-title-link')).toHaveAttribute('href', 'https://junewayne.github.io/3D-Mesh-Transformer-Mech-Interp/');
+    await expect(page.locator('#mesh-transformers .card-title-link')).toHaveAttribute('href', './mesh-slides.html');
     await expect(page.locator('#mesh-transformers strong, #reward-hacking strong')).toHaveText(['Ongoing research', 'Ongoing research']);
     await expect(page.locator('#reward-hacking')).not.toContainText('Co-Author');
     await expect(page.locator('#reward-hacking a').filter({ hasText: 'Aikyam Lab' })).toHaveAttribute('href', 'https://chirag-agarwall.github.io/');
   }
-  await page.goto('/mesh-slides.html');
-  await expect(page.locator('#slide-select option')).toHaveCount(15);
-  await expect(page.locator('#slide-counter')).toHaveText('1 / 15');
+  await page.locator('#mesh-transformers .card-title-link').click();
+  await expect(page.locator('#slide-select option')).toHaveCount(55);
+  await expect(page.locator('#slide-counter')).toHaveText('1 / 55');
   await page.getByRole('button', { name: 'Next slide' }).click();
   await expect(page).toHaveURL(/#slide-2$/);
   await expect(page.locator('.slide-animation')).toHaveCount(1);
@@ -672,11 +672,11 @@ test('ongoing research cards show current resources and the standalone deck work
   expect(first.equals(await page.locator('.slide-animation').screenshot())).toBe(false);
   await page.locator('#slide-stage').focus();
   await page.keyboard.press('End');
-  await expect(page.locator('#slide-counter')).toHaveText('15 / 15');
+  await expect(page.locator('#slide-counter')).toHaveText('55 / 55');
   await expect(page.getByRole('button', { name: 'Next slide' })).toBeDisabled();
   await page.locator('#slide-select').selectOption('1');
   await page.reload();
-  await expect(page.locator('#slide-counter')).toHaveText('2 / 15');
+  await expect(page.locator('#slide-counter')).toHaveText('2 / 55');
   await expect(page.getByRole('link', { name: 'Download PowerPoint' })).toHaveAttribute('href', './assets/PowerPoints/Collaboration%20Request.pptx');
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await expect(page.locator('.slide-animation')).toHaveCount(0);
@@ -687,7 +687,7 @@ test('ongoing research cards show current resources and the standalone deck work
   expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
   const base = '/assets/slides/mesh-transformers/';
   const manifest = await (await request.get(base + 'slides.json')).json();
-  expect(manifest.slides).toHaveLength(15);
+  expect(manifest.slides).toHaveLength(55);
   for (const slide of manifest.slides) {
     expect((await request.head(base + slide.background)).ok()).toBe(true);
     for (const animation of slide.animations) expect((await request.head(base + animation.src)).ok()).toBe(true);
