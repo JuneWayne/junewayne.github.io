@@ -192,7 +192,7 @@ test('the profile Resume PDF link opens the current resume', async ({ page, cont
   expect(pdf.ok()).toBe(true);
   expect((await pdf.body()).subarray(0, 5).toString()).toBe('%PDF-');
   const opened = context.waitForEvent('page');
-  const requested = context.waitForEvent('request', request => request.url().endsWith('/assets/Resume/Ethan_Cao_PhD_CV.pdf'));
+  const requested = context.waitForEvent('request', request => request.url() === new URL(site.cv.url, page.url()).href);
   await link.click();
   const popup = await opened;
   // Headless Chromium downloads PDFs instead of displaying its built-in viewer.

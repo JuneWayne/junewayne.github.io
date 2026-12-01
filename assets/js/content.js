@@ -7,7 +7,7 @@ export const site = {
   name: "Ethan (Yisong) Cao",
   bio: [
     "I’m a fourth-year undergraduate at the University of Virginia, majoring in Data Science with a concentration in Artificial Intelligence and minoring in Computer Science.",
-    "I am primarily interested in the mechanistic interpretability of large language models and multimodal models, with a focus deciphering reward hacking and misalignment behaviors that arise during post-training.",
+    "I am primarily interested in the mechanistic interpretability and introspection of large language and multi-modal modals, with a focus deciphering reward hacking and misalignment behaviors that arise during post-training.",
     "Additionally, my interests include investigating the verbalization techniques of LLM hidden activations for safety alignment auditing, exploring new transformer architecture design for efficient reasoning, as well as investigating how effective data curation could be done to reduce post-training costs for practical industry settings.",
     "I believe in research for impact. I measure my work by whether it addresses persistent challenges or uncovers insights that have not yet surfaced in the field. I’m open to inquiries and opportunities, not to mention I am actively seeking graduate opportunities and internships myself."
   ],
@@ -22,11 +22,11 @@ export const site = {
     { label: "LinkedIn", url: "https://www.linkedin.com/in/ethan-yisong-cao/" },
   ],
   cv: {
-    "url": "./assets/Resume/Ethan_Cao_PhD_CV.pdf",
+    "url": "./assets/Resume/Ethan_Cao_PhD_CV.pdf?v=20261201",
     "education": [
       {
         "degree": "B.S. in Data Science",
-        "institution": "University of Virginia · School of Data Science and School of Engineering",
+        "institution": "University of Virginia · School of Data Science – Stephenson Bicentennial Scholar",
         "detail": "Concentration in Artificial Intelligence | Minor in Computer Science",
         "status": "September 2023 – May 2027",
         "notes": [
@@ -491,10 +491,10 @@ export const site = {
     },
     {
       "id": "reward-hacking",
-      "title": "Reward Hacking: Examining the Effects of Weight Deletion on Reward-Hacking Behavior of LLMs",
-      "summary": "Investigating whether selectively deleting model weights can make a model more likely to exploit gaps in a reward function, and whether such effects of reward hacking transfers or generalizes to unseen tasks.",
+      "title": "Reward Hacking: Defending Against Subliminal Transfer of Reward Hacking Tendencies via Weight Deletion",
+      "summary": "Investigating what mechanisms enable the subliminal transfer of misalignment between language models, and whether we can selectively disrupt these mechanisms while preserving beneficial knowledge transfer during model distillation.",
       "details": [
-        "Designing controlled experiments to test whether learned weight deletion makes models more prone to reward hacking during coding RL, measuring how often they pass contradictory unit tests and how accurately they solve the original tasks."
+        "Evaluating whether learned weight deletion or other post-training methods could suppress the subliminal transfer of reward hacking behavior to the student model, including tendencies that generalizes such misalignment to other tasks beyond hacking."
       ],
       "ongoing": true,
       "supervisors": "Ahson Saiyed and Dr. Chirag Agarwal",
