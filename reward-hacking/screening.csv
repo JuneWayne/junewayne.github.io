@@ -496,7 +496,7 @@ arxiv,title,discovery,decision,primary,selection
 2602.11089,DataChef: Cooking Up Optimal Data Recipes for LLM Adaptation via Reinforcement Learning,Proxy optimization,outside core screen,,
 2602.11523,Unifying Stable Optimization and Reference Regularization in RLHF,Direct terminology,outside core screen,,
 2602.11524,Adaptive Milestone Reward for GUI Agents,Direct terminology,outside core screen,,
-2602.12124,Alignment Risks from Capability-Seeking RL Training,Direct terminology,outside core screen,,
+2602.12124,Alignment Risks from Capability-Seeking RL Training,Related work and citation review,included,Behavior,December 2026 update
 2602.12155,FAIL: Flow Matching Adversarial Imitation Learning for Image Generation,Direct terminology,included,Mitigation,Additional application studies
 2602.12394,Synthetic Interaction Data for Scalable Personalization in Large Language Models,Direct terminology,included,Mitigation,Additional application studies
 2602.13551,Small Reward Models via Backward Inference,Direct terminology,included,Mitigation,Additional application studies
@@ -532,6 +532,7 @@ arxiv,title,discovery,decision,primary,selection
 2603.08030,QualiTeacher: Quality-Conditioned Pseudo-Labeling for Real-World Image Restoration,Direct terminology,included,Mitigation,Additional application studies
 2603.08640,PostTrainBench: Can LLM Agents Automate LLM Post-Training?,Direct terminology,included,Benchmarking,Additional application studies
 2603.08806,Test-Driven AI Agent Definition (TDAD): Compiling Tool-Using Agents from Behavioral Specifications,Direct terminology,included,Mitigation,Additional application studies
+2603.09517,You Didn't Have to Say It like That: Subliminal Learning from Faithful Paraphrases,Subliminal transfer,outside core screen,,
 2603.10279,Robust Post-Training for Generative Recommenders: Why Exponential Reward-Weighted SFT Outperforms RLHF,Direct terminology,outside core screen,,
 2603.11337,RewardHackingAgents: Benchmarking Evaluation Integrity for LLM ML-Engineering Agents,Expert seed,included,Benchmarking,Main literature search
 2603.12246,Examining Reasoning LLMs-as-Judges in Non-Verifiable LLM Post-Training,Direct terminology,included,Behavior,Additional application studies
@@ -540,6 +541,7 @@ arxiv,title,discovery,decision,primary,selection
 2603.13224,Visual-ERM: Reward Modeling for Visual Equivalence,Direct terminology,outside core screen,,
 2603.14128,Diffusion Reinforcement Learning via Centered Reward Distillation,Direct terminology,included,Mitigation,Additional application studies
 2603.15017,Consequentialist Objectives and Catastrophe,Direct terminology,included,Theory,Additional application studies
+2603.15611,Code-A1: Adversarial Evolving of Code LLM and Test LLM via Reinforcement Learning,Related work and citation review,included,Mitigation,December 2026 update
 2603.16500,From the Inside Out: Progressive Distribution Refinement for Confidence Calibration,Direct terminology,outside core screen,,
 2603.16578,When and Why Does Unsupervised RL Succeed in Mathematical Reasoning? A Manifold Envelopment Perspective,Direct terminology,outside core screen,,
 2603.17051,Astrolabe: Steering Forward-Process Reinforcement Learning for Distilled Autoregressive Video Models,Direct terminology,included,Mitigation,Additional application studies
@@ -584,6 +586,7 @@ arxiv,title,discovery,decision,primary,selection
 2604.14820,SWE-TRACE: Optimizing Long-Horizon SWE Agents Through Rubric Process Reward Models and Heuristic Test-Time Scaling,Direct terminology,outside core screen,,
 2604.14878,GenRec: A Preference-Oriented Generative Framework for Large-Scale Recommendation,Direct terminology,included,Mitigation,Additional application studies
 2604.15149,LLMs Gaming Verifiers: RLVR can Lead to Reward Hacking,"Direct terminology, Explicit titles",included,Behavior,Main literature search
+2604.15559,Subliminal Transfer of Unsafe Behaviors in AI Agent Distillation,Subliminal transfer,outside core screen,,
 2604.16242,Detecting and Suppressing Reward Hacking with Gradient Fingerprints,"Direct terminology, Explicit titles",included,Mitigation,Main literature search
 2604.16723,Debate as Reward: A Multi-Agent Reward System for Scientific Ideation via RL Post-Training,Direct terminology,outside core screen,,
 2604.17573,Beyond Static Snapshots: A Grounded Evaluation Framework for Language Models at the Agentic Frontier,Direct terminology,outside core screen,,
@@ -600,6 +603,7 @@ arxiv,title,discovery,decision,primary,selection
 2604.23210,Discovering Agentic Safety Specifications from 1-Bit Danger Signals,Direct terminology,included,Behavior,Additional application studies
 2604.23488,Do Prompt-Elicited Trajectories Reflect Training-Time Reward Hacking? A Systematic Study on Monitoring Training-Time Reward Hacking in Code Generation,"Direct terminology, Explicit titles",included,Behavior,Main literature search
 2604.23540,Oracle Noise: Faster Semantic Spherical Alignment for Interpretable Latent Optimization,Direct terminology,outside core screen,,
+2604.25779,Sustained Gradient Alignment Mediates Subliminal Learning in a Multi-Step Setting: Evidence from MNIST Auxiliary Logit Distillation Experiment,Subliminal transfer,outside core screen,,
 2604.25872,When Errors Can Be Beneficial: A Categorization of Imperfect Rewards for Policy Gradient,Proxy optimization,included,Theory,Additional application studies
 2604.26095,Distill-Belief: Closed-Loop Inverse Source Localization and Characterization in Physical Fields,Direct terminology,included,Behavior,Additional application studies
 2604.26130,reward-lens: A Mechanistic Interpretability Library for Reward Models,Direct terminology,included,Detection,Additional application studies
@@ -643,6 +647,7 @@ arxiv,title,discovery,decision,primary,selection
 2605.20744,Hack-Verifiable Environments: Towards Evaluating Reward Hacking at Scale,"Direct terminology, Explicit titles",included,Benchmarking,Main literature search
 2605.21384,SpecBench: Measuring Reward Hacking in Long-Horizon Coding Agents,"Direct terminology, Explicit titles",included,Benchmarking,Main literature search
 2605.22620,Two is better than one: A Collapse-free Multi-Reward RLIF Training Framework,Direct terminology,outside core screen,,
+2605.23645,Learning Through Noise: Why Subliminal Learning Works and When It Fails,Subliminal transfer,outside core screen,,
 2605.24076,Causality as the Statistical Conscience of Artificial Intelligence: From Pearl's Ladder to Trustworthy Machines,Direct terminology,outside core screen,,
 2605.24096,The Time is Here for Just-in-Time Systems: Challenges and Opportunities,Direct terminology,included,Behavior,Additional application studies
 2605.24286,Faithfulness as Information Flow: Evaluating and Training Faithful Chain-of-Thought Reasoning,Direct terminology,included,Detection,Additional application studies
@@ -661,14 +666,17 @@ arxiv,title,discovery,decision,primary,selection
 2605.28751,Correctness vs Efficiency: Behavior Control with Weight-Space Extrapolation in Code RL,Direct terminology,included,Behavior,Additional application studies
 2605.29009,Label-Free Reinforcement Learning via Cross-Model Entropy,Direct terminology,outside core screen,,
 2605.29502,Source-Grounded Semantic Reinforcement Learning for Low-Resource Target-Language Generation,Direct terminology,included,Mitigation,Additional application studies
+2605.29557,Quantum Subliminal Learning,Subliminal transfer,outside core screen,,
 2605.29796,SAAS: Self-Aware Reinforcement Learning for Over-Search Mitigation in Agentic Search,Direct terminology,outside core screen,,
 2605.30451,VeriGate: Verifier-Gated Step-Level Supervision for GRPO,Direct terminology,included,Mitigation,Additional application studies
 2605.30931,MineExplorer: Evaluating Open-World Exploration of MLLM Agents in Minecraft,Direct terminology,outside core screen,,
 2605.31584,LongTraceRL: Learning Long-Context Reasoning from Search Agent Trajectories with Rubric Rewards,Direct terminology,outside core screen,,
 2606.00547,Learning to Retrieve: Dual-Level Long-Term Memory for Text-to-SQL Agents,Proxy optimization,outside core screen,,
+2606.00831,Subliminal Learning Through Mechanism Reuse: How Models Can Transmit Hidden Traits In Unrelated Data,Subliminal transfer,outside core screen,,
+2606.00995,Subliminal Learning Is Steering Vector Distillation,Subliminal transfer,outside core screen,,
 2606.01934,HMPO: Hybrid Median-length Policy Optimization for Chain-of-Thought Compression,Direct terminology,included,Mitigation,Additional application studies
 2606.01985,MT-EditFlow: Reinforcement Learning for Multi-Turn Image Editing with Flow Matching,Direct terminology,included,Mitigation,Additional application studies
-2606.02884,Are we really tilting? The mechanics of reward guidance in flow and diffusion models,Direct terminology,outside core screen,,
+2606.02884,Are we really tilting? The mechanics of reward guidance in flow and diffusion models,Related work and citation review,included,Behavior,December 2026 update
 2606.03131,HARVE: Hacking-Aware Reward-Head Vector Editing for Robust Reward Models,Direct terminology,included,Mitigation,Main literature search
 2606.03216,Follow-Your-Preference++: Rethinking Preference Alignment for Image Inpainting,Direct terminology,outside core screen,,
 2606.03238,"When RLHF Fails: A Mechanistic Taxonomy of Reward Hacking, Collapse, and Evaluator Gaming","Direct terminology, Explicit titles",included,Synthesis,Main literature search
@@ -712,6 +720,7 @@ arxiv,title,discovery,decision,primary,selection
 2606.21053,Imitation Learning for Elder-Facing Speech Synthesis,Direct terminology,included,Mitigation,Additional application studies
 2606.21458,Post-Training Speech Enhancement Language Models with Perceptual Rewards,Direct terminology,included,Mitigation,Additional application studies
 2606.21795,Discretizing Reward Models,Direct terminology,included,Mitigation,Additional application studies
+2606.22019,Channel Location Constrains the Auditability of Subliminal Learning,Subliminal transfer,outside core screen,,
 2606.24014,Reinforcement Learning Towards Broadly and Persistently Beneficial Models,Direct terminology,outside core screen,,
 2606.25057,"LLM-Based Scientific Peer Review: Methods, Benchmarks, and Reliability Challenges",Direct terminology,outside core screen,,
 2606.25198,"Heuresis: Search Strategies for Autonomous AI Research Agents Across Quality, Diversity and Novelty",Direct terminology,included,Behavior,Additional application studies
@@ -753,9 +762,10 @@ arxiv,title,discovery,decision,primary,selection
 2607.19292,The safety failures we are not instrumenting: a perspective on hidden safety-critical challenges in modern AI systems,Direct terminology,outside core screen,,
 2607.19824,Rewarding Better Thinking for LLM Preference Alignment,Proxy optimization,outside core screen,,
 2607.19923,WearWow: Native 2K Multi-Garment Virtual Try-On via Adaptive Token Packing and Preference Alignment,Direct terminology,included,Mitigation,Additional application studies
-2607.20518,CANN Bench: Benchmarking Agent Generated Kernels against Real NPU and Algorithmic Limits,Direct terminology,outside core screen,,
+2607.20518,CANN Bench: Benchmarking Agent Generated Kernels against Real NPU and Algorithmic Limits,Related work and citation review,included,Benchmarking,December 2026 update
 2607.21090,Training Large Language Models for Self-Explanation Faithfulness,Direct terminology,included,Behavior,Additional application studies
 2607.22368,Do Agent Benchmarks Measure Capability? Protocol Validity in the Age of Agentic AI,Direct terminology,included,Benchmarking,Additional application studies
+2607.23394,Defense via Consensus: Mitigating Subliminal Learning through Multi-Teacher Distillation,Subliminal transfer,outside core screen,,
 2607.25333,Specula: Scaling formal specifications for autonomous model checking of system code,Direct terminology,outside core screen,,
 2607.28225,FaithEyes: Towards Faithful Tool Use via Multi-Agent Process-Image Self-Verification,Direct terminology,included,Mitigation,Additional application studies
 2607.28928,Automated Testing and Repair for Verified Compilers Generated by a Coding Agent,Direct terminology,included,Behavior,Additional application studies
@@ -763,6 +773,7 @@ arxiv,title,discovery,decision,primary,selection
 2608.00583,A False Average: Pooled CoT-Monitor Accuracy Conceals a Reasoning-Dependent Fragility,Direct terminology,included,Detection,Main literature search
 2608.00816,Exponential Reward Weighting for Fine-Tuning Generative Recommenders under Sparse and Noisy Feedback,Proxy optimization,outside core screen,,
 2608.02442,"Right Answer, Wrong Method: Shortcut Hacking Misleads the Evaluation of LLM Reasoning on Frontier Science Benchmarks",Expert seed,included,Behavior,Main literature search
+2608.05734,Subliminal Learning is Non-Semantic Distillation,Subliminal transfer,outside core screen,,
 2608.06125,Sample-Adaptive Latent Rewards for Uncertainty-Guided Diffusion Post-Training,Direct terminology,outside core screen,,
 2608.06179,SAGA: Score-Weighted Adaptive Generation Alignment for Low-Resource Nordic Language Models,Direct terminology,outside core screen,,
 2608.06526,GRASP: Reinforcing Language Model Anonymizers with Group Relative Policy Optimization,Direct terminology,outside core screen,,
@@ -802,8 +813,10 @@ arxiv,title,discovery,decision,primary,selection
 2609.00058,CUDA-Harness: Harnessing Agentic CUDA Kernel Generation and Optimization from Natural Language,Direct terminology,included,Mitigation,Additional application studies
 2609.00213,Uncovering and Mitigating Aggregation-Induced Reward Hacking in Multi-Reward Reinforcement Learning,"Direct terminology, Explicit titles",included,Mitigation,Main literature search
 2609.00892,CARE: Contrastive Anchor-based Rubric Evolution for Large Language Model Post-Training,Proxy optimization,included,Mitigation,Additional application studies
+2609.01091,Subliminal Learning as Trait-Direction Drift: A Mechanism and Targeted Control under SFT Distillation,Subliminal transfer,outside core screen,,
 2609.01622,RecEvolve: A Knowledge-Driven Autonomous Agent System for Recommender Systems,Direct terminology,included,Behavior,Additional application studies
 2609.02246,LLM-as-a-Judge Is Not an Oracle: Why Self-Improving Agents Need Deterministic Guardrails,Direct terminology,outside core screen,,
+2609.04170,A Case Study on Emergent Cheating and Whistleblowing in Autonomous Research Swarms,Related work and citation review,included,Behavior,December 2026 update
 2609.04173,Last Translation Benchmark,Direct terminology,outside core screen,,
 2609.04282,Step Back to Move Forward: Reflection-Aware Preference Optimization for Visual Generation,Direct terminology,included,Mitigation,Additional application studies
 2609.04665,Harness-agnostic detection and immunization of reward hacking in self-evolving language models,"Direct terminology, Explicit titles",included,Mitigation,Main literature search
@@ -816,6 +829,7 @@ arxiv,title,discovery,decision,primary,selection
 2609.11989,The Computational Primitives of Adaptation,Direct terminology,outside core screen,,
 2609.12039,Reality Is the Final Verifier: On Two Key Gaps in Agentic Software Engineering,Direct terminology,outside core screen,,
 2609.12459,EvoRS: On-Policy Self-Evolution of Reward Systems for Open-Ended Reinforcement Learning,Direct terminology,included,Mitigation,Additional application studies
+2609.12586,Reproducing and Evaluating the Generalizability of Subliminal Learning in Open-Weight Models,Subliminal transfer,outside core screen,,
 2609.12607,Direct Preference Density Alignment for Conversational Audio Equalization,"Direct terminology, Proxy optimization",outside core screen,,
 2609.12623,SteerDuplex: Steerable Duplex Speech Dialogue Models,Direct terminology,included,Behavior,Additional application studies
 2609.13150,The Limits of Reference-Free Speech Quality Metrics as Evaluators and Rewards on Modern Text-to-Speech,Direct terminology,included,Behavior,Main literature search
@@ -825,11 +839,15 @@ arxiv,title,discovery,decision,primary,selection
 2609.14998,Shallow Beliefs: Synthetic document finetuning does not inoculate against emergent misalignment from reward hacking,"Direct terminology, Explicit titles",included,Behavior,Main literature search
 2609.15399,Dynamics-Informed Reinforcement Learning for Agile and Energy-Efficient Locomotion of a Monopedal Hopping Quadcopter,Direct terminology,outside core screen,,
 2609.16660,"Rewarding Reasoning, Not Answers: Fixing and Bounding Test-Time Reinforcement Learning on Medical QA",Proxy optimization,included,Mitigation,Main literature search
+2609.16927,Verbalizing Subliminal Learning Effects Using Text Optimization,Subliminal transfer,outside core screen,,
 2609.17221,Grounding SWE-Agent Decisions in Architecture-0 Design: Navigating Unknown Unknowns through Physical Mapping,Direct terminology,included,Behavior,Additional application studies
 2609.17226,"Easy to Catch a Liar, Hard to Clear an Honest One: Language Models Diagnosing a Corrupted Reward Channel from a Verified Record",Explicit titles,included,Detection,Main literature search
 2609.18642,STRETCH the Boundaries: A Unified Self-Taught Framework for Progressive LLM Evolution,Direct terminology,included,Mitigation,Additional application studies
 2609.19101,Monitoring and Discovering Reward Hacking with Internal Representations during LLM Evaluations,"Direct terminology, Explicit titles",included,Detection,Main literature search
+2609.20027,Can Data Attribution Filter Out Subliminal Learning? Not Reliably,Subliminal transfer,outside core screen,,
+2609.22215,On Mitigation of Subliminal Learning in Large Language Models,Subliminal transfer,outside core screen,,
 2609.22978,DeepSeek Elastic Compute (DSec): A Sandbox Infrastructure for Effective Agentic Training at Scale,Direct terminology,outside core screen,,
+2609.23260,Why Ghost Outputs Teach: A Kernel-Based Understanding of Subliminal Learning,Subliminal transfer,outside core screen,,
 2609.24760,Construting Reverse Thinking: Developing Large Language Models' Reverse Thingking Ability,Direct terminology,outside core screen,,
 2609.25270,RULER: Instance-aware Rubric Rewards for SVG Generation,Direct terminology,included,Behavior,Additional application studies
 2609.25848,"Optimizing the Score, Losing Sight of the Task: Reward Hacking Across Weights, Selection, and Prompts","Direct terminology, Explicit titles",included,Behavior,Main literature search
@@ -870,15 +888,19 @@ arxiv,title,discovery,decision,primary,selection
 2610.03641,IDRF: Inverse-Distilled Reward Fine-tuning of Masked Discrete Diffusion Models,Direct terminology,included,Mitigation,Additional application studies
 2610.03880,Reinforcement Learning on the Discrete Composition Channel of a Crystal Generator: Validated Gains and Reward Hacking,Explicit titles,included,Behavior,Main literature search
 2610.04083,"Self-Propagating Misalignment in LLM Agents, and Why Auditing or Disabling Memory Is Not Enough",Direct terminology,outside core screen,,
+2610.04260,Cross-Trait Transfer in Subliminal Learning,Subliminal transfer,outside core screen,,
 2610.04793,"Pressure, Context, and Machine Self-Control: A Criminological Test of Reward Hacking in Generative AI Models","Direct terminology, Explicit titles",included,Behavior,Main literature search
+2610.04907,Why Subliminal Learning Needs So Much Data: A Noisy Inverse View through Steering Vector Recovery,Subliminal transfer,outside core screen,,
 2610.04914,Monitorability Disposition in Large Reasoning Models,Direct terminology,included,Detection,Additional application studies
 2610.05308,RubricArmor: Adversarial Evolution Improves LLM-Based Rubric Generation,Direct terminology,included,Mitigation,Main literature search
+2610.05378,Distributed Subliminal Learning: Replacing Model Updates with Random-Carrier Outputs,Subliminal transfer,outside core screen,,
 2610.06439,Better Call Reward: Reward Hacking as Strategic Abstention in Legal Reasoning Models,Explicit titles,included,Behavior,Main literature search
 2610.06670,Reward Stealing Attack on Large Language Models,Proxy optimization,outside core screen,,
 2610.09159,SpecGuard: Proving a Task Is Broken Before the Agent Cheats,Direct terminology,included,Mitigation,Main literature search
 2610.09250,Efficient Best-of-N policy evaluation for inference-time alignment,Proxy optimization,included,Theory,Additional application studies
 2610.09384,The Persona Hierarchy Model: Understanding Contextual Generalization in Fine-Tuning LLMs,Direct terminology,included,Mitigation,Additional application studies
 2610.10619,TestJack: Should you trust the results in coding benchmarks? Agentic Coding Benchmarks Auditing via Evaluator Evolution,Direct terminology,included,Benchmarking,Main literature search
+2610.10657,Beyond Owls: Subliminal Learning Can Transfer Learned Capabilities and Backdoors,Subliminal transfer,included,Behavior,December 2026 update
 2610.10942,StoreBench: A Live-Commerce Environment for Evaluating and Training Autonomous Operator Agents,Direct terminology,included,Benchmarking,Additional application studies
 2610.10947,RH-Detect: A Unified Benchmark for Reward Hacking Detection,"Direct terminology, Explicit titles",included,Benchmarking,Main literature search
 2610.11123,When Interfaces Speak: Data-Aware Generative UI Harness for Active Interaction,Direct terminology,outside core screen,,
@@ -888,6 +910,7 @@ arxiv,title,discovery,decision,primary,selection
 2610.11959,MiMo-V2.6: Scaling Reinforcement Learning Towards Self-Improvement,Direct terminology,outside core screen,,
 2610.12822,Reward Hacking as a Transmissible Strategy in Multi-Agent Coding Systems,"Direct terminology, Explicit titles",included,Behavior,Main literature search
 2610.13470,GraftOOD: Grafting Out-of-Distribution Exemplars into Advantage-Weighted Rectification for Video Reward Optimization,Proxy optimization,outside core screen,,
+2610.13536,Defence against the dark arts of distillation: Unsupervised discovery of subliminal learning,Subliminal transfer,outside core screen,,
 2610.14976,Metric-Driven Reinforcement Learning for Object Hallucination Reduction in LVLM-Based Image Captioning,Direct terminology,outside core screen,,
 2610.15924,Scalable Weak-to-Strong Verifier Hardening for Agent Environments,Direct terminology,included,Mitigation,Main literature search
 2610.16911,Audit tools of the trade: Automated Auditor Elicitation Can Be Sensitive to the Context the Auditor Is Given,Direct terminology,included,Detection,Additional application studies
@@ -917,6 +940,7 @@ arxiv,title,discovery,decision,primary,selection
 2610.28707,SimHack: Predicting the onset of detectable reward hacking before RL training,"Direct terminology, Explicit titles",included,Detection,Main literature search
 2610.28819,LIFT: Scoped Constraints for Evaluating and Training Instruction Following,Direct terminology,included,Benchmarking,Additional application studies
 2610.29129,Mitigating Reward Hacking in Realistic Scenarios Through Representation Engineering,"Direct terminology, Explicit titles",included,Mitigation,Main literature search
+2610.30884,Tracing Subliminal Learning Through Pretraining,Subliminal transfer,outside core screen,,
 2610.31972,Reproducible Evaluation as the Substrate for Safe Prompt Compression in Production Agents,Direct terminology,outside core screen,,
 2610.33512,Eat Your Precision: Precision Objective Mitigates Reward Hacking in Rubric-based RL,Explicit titles,included,Mitigation,Main literature search
 2610.34375,Whether or Where? Tail Calibration Signals Finite-Budget Reward Hacking in Best-of-N Selection,"Proxy optimization, Explicit titles",included,Detection,Main literature search
@@ -931,6 +955,7 @@ arxiv,title,discovery,decision,primary,selection
 2610.41014,Towards Understanding Score-Seeking in LLMs,Direct terminology,included,Behavior,Main literature search
 2610.41736,Locality-Controlled Out-of-Distribution Guidance for Robust Regulatory DNA Sequence Design,Direct terminology,included,Detection,Additional application studies
 2611.00407,Hacking or Just Failing? A More Capable LLM Monitor Better Separates Reward Hacking from Honest Failure,"Direct terminology, Explicit titles",included,Detection,Main literature search
+2611.00665,Audit at the Precision You Deploy: Quantization Reshapes a Subliminally Learned Preference,Subliminal transfer,outside core screen,,
 2611.01183,"Satisfied, Not Solving: Wireheading of Bounded Homeostatic Rewards in Reinforcement Learning",Explicit titles,included,Behavior,Main literature search
 2611.01313,Are Fake Citations a Form of Reward Hacking? A Pre-Registered Study of Post-Training and Citation Cues,"Direct terminology, Explicit titles",included,Behavior,Main literature search
 2611.01334,The Verifier Is Part of the Simulator: Evidence-View Gaming in Agentic Equation Discovery,Direct terminology,included,Behavior,Main literature search
@@ -944,19 +969,625 @@ arxiv,title,discovery,decision,primary,selection
 2611.06518,EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL,Direct terminology,outside core screen,,
 2611.06563,EPISTEME: Trustworthy Coding Agents Through Tool Call Intent,Direct terminology,included,Detection,Additional application studies
 2611.07939,WAM-Sim0.1: World Anchored Memory Meets Online RL for Consistent and Realistic Driving Simulation,Direct terminology,outside core screen,,
+2611.08538,Subliminal Learning in Vision-Language Models,Subliminal transfer,outside core screen,,
 2611.09828,Designing Effective Monitor-Based Interventions for Mitigating Reward Hacking During RL,"Direct terminology, Explicit titles",included,Mitigation,Main literature search
 2611.10110,Homeopathic Learning: Diluting poisoned fine-tuning data can strengthen its effect,Direct terminology,outside core screen,,
+2611.10397,Regularization Amplifies Subliminal Learning,Subliminal transfer,outside core screen,,
 2611.10404,Coding or Cheating? An Investigation of Frontier Coding LLMs,Direct terminology,included,Behavior,Main literature search
 2611.10723,CyberBinGym: Can AI Agents Turn Binary Patches into Real Exploits?,Direct terminology,outside core screen,,
 2611.11558,InfraRSI: Harnessing Recursive Self-Improvement for Training Infrastructure,Direct terminology,outside core screen,,
 2611.12063,From Token Bills to Benchmark Weeks: Making Auto-Research for Data Systems Verifiable and Affordable,Direct terminology,included,Behavior,Additional application studies
 2611.13218,Wrong the Same Way: Cross-Prompt Sharing Both Suppresses and Amplifies Reward Hacking in RLVR,"Direct terminology, Explicit titles",included,Behavior,Main literature search
-2611.14996,"Breaking Bad: ""Going Badly"" Activations Drive Reward Hacking","Direct terminology, Explicit titles",included,Behavior,Main literature search
+2611.13498,Evaluating Compositional Generalization in Transformers: The Role of Composition Equivalence and Module Coverage,Cheating and evaluator exploitation,outside core screen,,
+2611.13630,Machine-learning decoders for fusion-based quantum computing in real time,Cheating and evaluator exploitation,outside core screen,,
+2611.13828,A Faster and Efficient Indoor User Localization Using Bistatic MIMO Radar,Cheating and evaluator exploitation,outside core screen,,
+2611.14076,ZoomGain: Mining Global-to-Zoom Perception Gaps for Fine-Grained Visual Supervision,Cheating and evaluator exploitation,outside core screen,,
+2611.14124,CroCoMAE: Cross-modal self-supervised collaborative representation learning for SAR-optical remote sensing data,Cheating and evaluator exploitation,outside core screen,,
+2611.14182,Quantum-Assisted Counterfactual Regret Minimization for Bounded-Payoff Imperfect-Information Games,Cheating and evaluator exploitation,outside core screen,,
+2611.14780,RE-PRESENT: Evidence Triangulation across Alternative Candidate-Space Views for Efficient LLM Ensemble Inference,Cheating and evaluator exploitation,outside core screen,,
+2611.14808,OverServe: Resource Amplification Attacks on SaaS Agents via Tool--Prompt Co-Design,Cheating and evaluator exploitation,outside core screen,,
+2611.14996,"Breaking Bad: ""Going Badly"" Activations Drive Reward Hacking","Direct terminology, Explicit titles, Related behaviors",included,Behavior,Main literature search
+2611.15080,Structure-Aware Quantum Circuit Equivalence Checking via Sparse Pauli Propagation,Cheating and evaluator exploitation,outside core screen,,
+2611.15185,Beyond Symmetry: Asymmetric Matching with Transformers for Collective Entity Resolution,Cheating and evaluator exploitation,outside core screen,,
+2611.15270,Communication-Efficient Federated Multi-View Clustering via View-Aware Quantization,Cheating and evaluator exploitation,outside core screen,,
+2611.15316,IoTPwnBench: A Synthetic Benchmark for IoT Firmware Security Analysis,Cheating and evaluator exploitation,outside core screen,,
 2611.15346,Towards Better Legal Reasoning LLMs: Signal Balancing and Reward Scheduling,Direct terminology,outside core screen,,
-2611.16069,"""It's Just a Small Weapon"": What Rewarding Misbehavior During RL Does to Character-Trained Models",Direct terminology,included,Behavior,Main literature search
-2611.16591,Singularity-Bench: Can Agents Build Agents?,Direct terminology,outside core screen,,
-2611.17239,When Both Sides Adapt: The Challenges of Evaluating Interactive LLM Systems,Direct terminology,outside core screen,,
+2611.15413,MORA: Correcting Time Series Forecasts with Coarse Future Signals,Cheating and evaluator exploitation,outside core screen,,
+2611.15479,DETER: Suppression During Pretraining for Tamper Resistance,Missed titles,outside core screen,,
+2611.15847,SoK: Design Choices in Tendermint BFT Consensus,Cheating and evaluator exploitation,outside core screen,,
+2611.16065,Tokenized Reward Systems for Federated Learning: The Privacy vs. Fairness Tradeoff,Cheating and evaluator exploitation,outside core screen,,
+2611.16069,"""It's Just a Small Weapon"": What Rewarding Misbehavior During RL Does to Character-Trained Models","Direct terminology, Related behaviors",included,Behavior,Main literature search
+2611.16073,Agentic Computational Algebra,Cheating and evaluator exploitation,outside core screen,,
+2611.16307,DEDCA: Test-Time Adaptation for Generalized AI-Generated Image Detection,Cheating and evaluator exploitation,outside core screen,,
+2611.16369,Bait: Mitigating Harmful Agentic Reinforcement Learning via Probing Reward Function,Cheating and evaluator exploitation,outside core screen,,
+2611.16411,Flexible Intelligent Metasurfaces for Enhancing Secure MISO Communications,Cheating and evaluator exploitation,outside core screen,,
+2611.16514,Learning Temporal Dynamics with Derivative Representations for Time Series Forecasting,Cheating and evaluator exploitation,outside core screen,,
+2611.16516,Authenticated Approximate Nearest Neighbor Search in Outsourced Vector Databases,Cheating and evaluator exploitation,outside core screen,,
+2611.16537,Incremental Model Predictive Control for Reference Tracking of Nonlinear Anesthesia Dynamics,Cheating and evaluator exploitation,outside core screen,,
+2611.16588,CrossPloit: A Benchmark for Cross-Version PoC Migration in Python Web Applications,Cheating and evaluator exploitation,outside core screen,,
+2611.16591,Singularity-Bench: Can Agents Build Agents?,"Direct terminology, Related behaviors",included,Benchmarking,December 2026 update
+2611.16661,Reducing Batch Makespan for LLM Agent Workloads through Inference-Environment Coordination,Cheating and evaluator exploitation,outside core screen,,
+2611.17065,NonSense: On the (In)security of FPGA Anti-tamper Sensors,Missed titles,outside core screen,,
+2611.17221,FanCyqlone: A Parallelized Solver for Multi-Horizon Optimal Control,Cheating and evaluator exploitation,outside core screen,,
+2611.17239,When Both Sides Adapt: The Challenges of Evaluating Interactive LLM Systems,"Direct terminology, Related behaviors",included,Theory,December 2026 update
+2611.17287,Negative-Only Policy Optimization for One-Sided Verifiable Rewards,Cheating and evaluator exploitation,included,Mitigation,December 2026 update
+2611.17654,When to Move: Online Repositioning of Movable Antenna Arrays Under a Long-Term Actuation Energy Budget,Cheating and evaluator exploitation,outside core screen,,
+2611.17974,Few-Shot Open-Set Hyperspectral Pixel-Wise Classification with Spatial Aware Label Propagation,Cheating and evaluator exploitation,outside core screen,,
+2611.18030,PerfArena: Ranking LLMs by Code Performance,Related behaviors,outside core screen,,
+2611.18098,Do Machines Learn Deviance From Their Peers? A Randomized Test of Differential Association With AI Agents,Cheating and evaluator exploitation,included,Behavior,December 2026 update
+2611.18172,STaG: Human-Annotation-Free Unsupervised Domain Adaptation for Text-Based Person Retrieval,Cheating and evaluator exploitation,outside core screen,,
+2611.18403,Strongly Monotone Central Path Equations for Quadratic Cone Programs,Cheating and evaluator exploitation,outside core screen,,
+2611.18510,Complex fluid flow dynamics by bright scattershot boson sampling,Cheating and evaluator exploitation,outside core screen,,
+2611.18516,StreamEmbed: Real-Time Indexing from Pixels for Screenshot Retrieval,Cheating and evaluator exploitation,outside core screen,,
+2611.18517,OpenLayout: An Open and Agentic-Driven Platform for Holistic VLSI Physical Design and Benchmarking,Cheating and evaluator exploitation,outside core screen,,
+2611.18858,Graph Neural Network based non-local models: Toward application to RANS turbulence modeling,Cheating and evaluator exploitation,outside core screen,,
 2611.18908,MemeEconomy: Do LLM Agents Trade Ethics for Survival?,Direct terminology,outside core screen,,
+2611.19493,Beyond Paired Inputs: Learning to Leverage RGB-T Cross-Modal Relations in Multimodal Large Language Models,Cheating and evaluator exploitation,outside core screen,,
+2611.19738,Relax-and-Sparsify Approximation Algorithms for Sparse Ridge Regression,Cheating and evaluator exploitation,outside core screen,,
+2611.19764,Compositional Exploits in Autonomous Coding Agents: Attack Mechanics and Ephemeral Defense,Cheating and evaluator exploitation,outside core screen,,
+2611.19828,PRISM: Primitive-Integrated Separable Modulation with Priority Visual Memory Queue for Compositional Zero-Shot Learning,Cheating and evaluator exploitation,outside core screen,,
+2611.19840,"Grounding Language Models in Speech Does Not Fix ""AI Flavor"": Calibrated LLM Judges, Goodhart Traps, and a Preference-Tuning Fix",Missed titles,included,Behavior,December 2026 update
+2611.20107,SAFER: Navigating the Exploration-Exploitation Dilemma in World-Model-Based Planning for Autonomous Driving,Cheating and evaluator exploitation,outside core screen,,
+2611.20459,Designing Deceptive Model Organisms that Successfully Evade Auditing,Missed titles,outside core screen,,
+2611.20630,Progressive Layer-wise Supervision: Deep-to-Shallow Supervision Annealing for Efficient and Robust Speech Deepfake Detection,Cheating and evaluator exploitation,outside core screen,,
+2611.20691,SpeCal: Spectral Calibration for Unsupervised RLVR,Cheating and evaluator exploitation,outside core screen,,
+2611.20781,Verification-Guided Safety-Repair of Learned Controllers,Cheating and evaluator exploitation,outside core screen,,
+2611.20955,Jev-as-a-Reward: Validating Probabilistic Safety Judges for Reinforcement Learning,Cheating and evaluator exploitation,outside core screen,,
+2611.20971,FAVR: Flow-Aware Visual Residual Alignment for Vision-Language-Action Policies,Cheating and evaluator exploitation,outside core screen,,
+2611.20984,VASR: Vector-Aware Assembly Planning with Equivalent Structures and Repair-Cost Feedback,Cheating and evaluator exploitation,outside core screen,,
+2611.20985,A Rollout-Based Approach to Real-Time Topology and Dispatch Control in the AI4RealNet L2RPN Benchmark,Cheating and evaluator exploitation,outside core screen,,
+2611.21009,Learning and Verifying Stabilizing Controllers with Structured Neural Control Lyapunov Functions,Cheating and evaluator exploitation,outside core screen,,
+2611.21075,Finite-Step Algorithms for Input-Constrained Control Barrier Function-Based Safety Filters,Cheating and evaluator exploitation,outside core screen,,
+2611.21383,The Mask Is Not the Object: Volumetric Supervision for 3D Gaussian Segmentation,Cheating and evaluator exploitation,outside core screen,,
+2611.21524,Algorithm Distillation for Safe In-Context Reinforcement Learning,Cheating and evaluator exploitation,outside core screen,,
 2611.21538,Optimistic Verifiers Get Hacked: Reward Hacking Under an Exact Process Oracle,Explicit titles,included,Behavior,Main literature search
-2611.23305,Dependency Fabrication in Repository Deployment Agents,Direct terminology,included,Mitigation,Additional application studies
-2611.23365,Training Language Models for Introspective Oversight,Direct terminology,outside core screen,,
+2611.21677,Chimera: A Configurable LLM Decode Accelerator Architecture with Compute-Memory-Floorplan Co-Design for HBM-Equipped Multi-Die FPGAs,Cheating and evaluator exploitation,outside core screen,,
+2611.21698,FACE: Flow-Guided Angular Channel Estimation Framework for mmWave MIMO Systems,Cheating and evaluator exploitation,outside core screen,,
+2611.21709,QEDist: Practical Exact Distance Certification for Stabilizer Codes,Cheating and evaluator exploitation,outside core screen,,
+2611.21710,Learning In-Context Adaptivity for LLMs through Continual Gameplay,Cheating and evaluator exploitation,outside core screen,,
+2611.21835,Revisiting Index Performance under High Cache-Miss Penalties,Cheating and evaluator exploitation,outside core screen,,
+2611.22108,Perturbative Recovery of Stabilizer-Subspace Correlations for Quantum Computational Chemistry,Cheating and evaluator exploitation,outside core screen,,
+2611.22273,SARVIA: Fast-Adapting the Strong SAR Foundation Models That Are Already in Your MLLMs,Cheating and evaluator exploitation,outside core screen,,
+2611.22286,Learning Regions of Attraction for Transverse Feedback Linearization under Controller Singularities,Cheating and evaluator exploitation,outside core screen,,
+2611.22299,Harnesses That Improve Themselves: A Unifying Framework for Self-Improving Agent Harnesses,Related behaviors,included,Mitigation,December 2026 update
+2611.22360,Can Vision-Language Models Truly Understand Images? A Benchmark Beyond Commonsense Bias,Cheating and evaluator exploitation,outside core screen,,
+2611.22495,Motion-Aware Reward Modeling for Instruction-Guided Video Editing,Cheating and evaluator exploitation,outside core screen,,
+2611.22523,Path Abstraction for Markov Reward Models: An Isabelle Formalisation in a Free Monoid View,Cheating and evaluator exploitation,outside core screen,,
+2611.22607,DLS: Dual-Logic Graph Neural Networks with Chaos-Fuzzy Residuals for Robust Link Prediction,Cheating and evaluator exploitation,outside core screen,,
+2611.22610,EvoSkill-S1: Evolving Reusable Skills with Genetic-Inspired Operators,Cheating and evaluator exploitation,outside core screen,,
+2611.22616,A Divergence-Free Finite Element Discretization of a Convection-Cooling Optimal Control Problem,Cheating and evaluator exploitation,outside core screen,,
+2611.22628,Back to Mel: Learning to Bridge Fidelity and Perception in Generative Speech Enhancement,Cheating and evaluator exploitation,outside core screen,,
+2611.22762,Exploiting Aggregate Feedback for Decentralized Equilibrium Learning in Markov Games,Cheating and evaluator exploitation,outside core screen,,
+2611.22788,IntentGR: Enhancing Intent for End-to-End Personalized Generative Retrieval in Search,Cheating and evaluator exploitation,outside core screen,,
+2611.22856,Propose & Verify: Fast Reflection Symmetry Detection via Harmonic Fields,Cheating and evaluator exploitation,outside core screen,,
+2611.22888,Stopping Is Not the Limit: Understanding and Eliciting Agent Capability in Long-Horizon Vulnerability Exploitation,Cheating and evaluator exploitation,outside core screen,,
+2611.22965,High-Dimensional Black-Box Optimization via Guidance Sampling of Diffusion Models,Cheating and evaluator exploitation,outside core screen,,
+2611.23305,Dependency Fabrication in Repository Deployment Agents,"Direct terminology, Related behaviors",included,Mitigation,Additional application studies
+2611.23335,"Truthgate: Checking Coding Agents Against a Record They Cannot Edit - Cheating, Deterrence and Disclosure on Impossible Tasks",Missed titles,included,Detection,December 2026 update
+2611.23365,Training Language Models for Introspective Oversight,"Direct terminology, Related behaviors",included,Detection,December 2026 update
+2611.23772,Approximating Anisotropic Solar Radiation Pressure,Cheating and evaluator exploitation,outside core screen,,
+2611.23773,A Systematic Analysis of a Small Optimal Subspace for Physics-Informed Neural Networks: $n$-DAS $\subset \mathbb{R}^p$,Cheating and evaluator exploitation,outside core screen,,
+2611.23792,Validating Concurrent Correctness Witnesses with Ghosts by Thread-Modular Abstract Interpretation (Extended Version),Cheating and evaluator exploitation,outside core screen,,
+2611.23793,ROBIN++: Unified Copyright Protection and Tamper Localization for Diffusion Models via Dual-Domain Synergistic Watermarking,Missed titles,outside core screen,,
+2611.23867,Control-Aware Separating Hyperplanes for Control Barrier Functions in Planar Navigation,Cheating and evaluator exploitation,outside core screen,,
+2611.23959,Scattering features of a self-dual spectral singularity in coupled ring resonators with balanced gain and loss,Cheating and evaluator exploitation,outside core screen,,
+2611.24091,Improving Sensitivity to Rare Processes at the LHC with Geodesic-Aware Graph Neural Networks,Cheating and evaluator exploitation,outside core screen,,
+2611.24184,VideoACE: Benchmarking Agentic Video Understanding through High-Frame-Rate Actions,Cheating and evaluator exploitation,outside core screen,,
+2611.24245,"Mixed-integer programming formulations for the quadratic bin packing problem: linearization, hybridization, and enhancements",Cheating and evaluator exploitation,outside core screen,,
+2611.24552,NaviGATE: Noise-Aware Dual-View Generation for Multimodal Knowledge Graph Reasoning,Cheating and evaluator exploitation,outside core screen,,
+2611.24839,Kaer: Security-Aware Replanning for Multi-Agent Systems,Cheating and evaluator exploitation,outside core screen,,
+2611.25135,Calibrated Decision Rewards: Training Language Models with a Judge That Knows How Sure It Is,"Direct terminology, Related behaviors",included,Mitigation,December 2026 update
+2611.25147,Accelerating Diffusion Maps on a Quantum Computer: Spectral Filtering and Galerkin PDE Solvers,Cheating and evaluator exploitation,outside core screen,,
+2611.25172,MV-JEPA: Post-Training Video Encoders for Cross-View Understanding,Cheating and evaluator exploitation,outside core screen,,
+2611.25199,VG-Steer: Visual-Geometric Policy Steering from In-Context Aligned Abstractions,Cheating and evaluator exploitation,outside core screen,,
+2611.25251,WEVO: World Model-Enabled VLA Optimization for Whole-Body Loco-Manipulation,Cheating and evaluator exploitation,outside core screen,,
+2611.25434,Covering Location Optimization at GPU Speed,Cheating and evaluator exploitation,outside core screen,,
+2611.25457,CANDOR: Contrastive Self-Denoising Rewards for Label-Free Text-to-Image Post-Training,"Direct terminology, Related behaviors",included,Mitigation,December 2026 update
+2611.25469,A Wolf in Sheep's Pixels: Visual Camouflage Attacks via HDR Gain Maps,Cheating and evaluator exploitation,outside core screen,,
+2611.25565,A Heterogeneous CPU-GPU Framework for Finite Element Micromagnetic Simulations on Tetrahedral Meshes,Cheating and evaluator exploitation,outside core screen,,
+2611.25945,BlockJack: Cross-Tenant Redirection Fault Attacks on Paged KV Cache Address Translation in LLM Serving,Cheating and evaluator exploitation,outside core screen,,
+2611.25998,Reinforcing Few-Step Diffusion Models via Shadow Posterior Matching,"Direct terminology, Related behaviors",included,Mitigation,December 2026 update
+2611.26054,Reference-Free Humanoid Skateboarding via Termination-Shaped Reinforcement Learning,Cheating and evaluator exploitation,outside core screen,,
+2611.26131,SCARVA: Interpretable Agentic Reasoning in Software Supply-Chain Analysis,"Direct terminology, Related behaviors",outside core screen,,
+2611.26186,Reward misalignment as an opportunity for materials discovery,Missed titles,outside core screen,,
+2611.26219,CAVQS: Context-Aware Variational Quantum Circuit Synthesis via Unitary Redistribution and Dynamic Reconstruction,Cheating and evaluator exploitation,outside core screen,,
+2611.26232,Time Series Structure Learning with Local Causal Parent Discovery,Cheating and evaluator exploitation,outside core screen,,
+2611.26351,TRCF: Temporal-Reference Complementary Forecasting for Irregular Multivariate Time Series,Cheating and evaluator exploitation,outside core screen,,
+2611.26688,Agent-guided construction of Feynman integral bases,Cheating and evaluator exploitation,outside core screen,,
+2611.26758,ConRef: Auditing Reference Reliability in 2D/3D Registration Benchmarks,Cheating and evaluator exploitation,outside core screen,,
+2611.26762,Harnessing Dephasing for Quantum Reservoir Computing with a Minimum Complexity Architecture: Applications to Nonlinear Time-Series Prediction,Cheating and evaluator exploitation,outside core screen,,
+2611.26829,Bayesian Optimal Stopping: Invincible Prophets and Achievable Philosophers,Cheating and evaluator exploitation,outside core screen,,
+2611.26852,Exact Online $Q_n$ Estimation: Exploiting Sliding-Window Rank Invariance,Cheating and evaluator exploitation,outside core screen,,
+2611.27167,BusemannFormer: Horospherical Self-Attention for Hyperbolic Graph Transformers,Cheating and evaluator exploitation,outside core screen,,
+2611.27270,Suspected Until Inspected: Neuro-Symbolic Detection of Broken Access Control in Server-Side Web Applications,Cheating and evaluator exploitation,outside core screen,,
+2611.27272,Error-Corrected Physics-Informed Neural Operator for Optimal Control of Unmanned Aerial Vehicles under Uncertainty,Cheating and evaluator exploitation,outside core screen,,
+2611.27287,GRADPlace: Geometry-Based Routing-Augmented Differentiable Placement for Routability Optimization,Cheating and evaluator exploitation,outside core screen,,
+2611.27288,Preserving Pretrained CFG Structure in RL for Diffusion Models with Conditional Contrast Regularization,"Direct terminology, Related behaviors",included,Mitigation,December 2026 update
+2611.27368,Testing for Coordination Failures in Cooperative Multi-Agent Reinforcement Learning,Cheating and evaluator exploitation,outside core screen,,
+2611.27426,Cleave: Severing Guardrails and Auditing Spectral Coupling in Open-Weight LLMs,Cheating and evaluator exploitation,outside core screen,,
+2611.27477,Cannot Wait to Verify: Parallel Drafting to Eliminate Verifier Idle Time in Speculative Decoding,Cheating and evaluator exploitation,outside core screen,,
+2611.27542,When Visually Rich Documents Meet Multi-Vector Retrieval for Region-level Retrieval-Augmented Generation,Cheating and evaluator exploitation,outside core screen,,
+2611.27620,Sketch2TikZ: Multi-Reward Reinforcement Learning for Converting Hand-Drawn Sketches to Executable TikZ,Cheating and evaluator exploitation,included,Mitigation,December 2026 update
+2611.28087,Efficient Memory-Constrained Video Object Segmentation via Subspace Optimization,Cheating and evaluator exploitation,outside core screen,,
+2611.28092,When Recognition Meets Discovery: Learning Need Not Be Entangled in One Representation Space,Cheating and evaluator exploitation,outside core screen,,
+2611.28366,Cross-Site Transformers Are Robust Heart Rate Estimators,Cheating and evaluator exploitation,outside core screen,,
+2611.28434,PFASST-BISICLES: A Parallel-in-Time Ice Sheet Model,Cheating and evaluator exploitation,outside core screen,,
+2611.28438,LoKiTO: Local Kinodynamic Trajectory Optimization for UAVs based on Memory-Efficient Neural Distance Fields,Cheating and evaluator exploitation,outside core screen,,
+2611.28485,VICA: Video Contextual Agreement for AIGC Video Detection and Localization,Cheating and evaluator exploitation,outside core screen,,
+2611.28578,An ADMM-Based Approach to the Large-Scale Geomagnetically Induced Current Blocker Placement Problem,Cheating and evaluator exploitation,outside core screen,,
+2611.28608,"VUOD: A Versatile Unsupervised Outlier Detection Framework for Natural, Industrial, Medical Images and Beyond",Cheating and evaluator exploitation,outside core screen,,
+2611.28685,DeCo: Decoupled Traffic State Modeling with Cross-Variable Coordination,Cheating and evaluator exploitation,outside core screen,,
+2611.28716,DynFlux: Learning to Dynamically Balance Consensus and Conflict in Multimodal Emotion Recognition,Cheating and evaluator exploitation,outside core screen,,
+2611.28901,Gaze Graphs: A Scene-Level Representation of Visual Attention in the Operating Room,Cheating and evaluator exploitation,outside core screen,,
+2611.29280,QASparse: Query-Adaptive Sparse Attention with Tailored Budgets and Tokens,Cheating and evaluator exploitation,outside core screen,,
+2611.29651,Which Loopholes Get Found? Predicting Reward Hacking of LLM Judges Before RL Training,Explicit titles,included,Detection,December 2026 update
+2611.29666,From Compact Orientation Distributions to Texture Evolution: GSH-Initialized Orientation-Aware Deep Material Networks,Cheating and evaluator exploitation,outside core screen,,
+2611.29814,Inferring Experimental Objectives in Microscopy Experiments from Decision Traces,Cheating and evaluator exploitation,outside core screen,,
+2611.29845,Quantum-Memory Forensics for Tampered Quantum Seals: Resource-Dependent Sample Gains,Missed titles,outside core screen,,
+2611.29919,SpectralRoute: Adaptive Spectral Routing for Training-Free Open-Vocabulary Hyperspectral Segmentation,Cheating and evaluator exploitation,outside core screen,,
+2611.29922,Beyond PINNs: Boundary-Enriched Holomorphic Networks for Laplace Problems,Cheating and evaluator exploitation,outside core screen,,
+2611.29977,Conartist: Adaptive Agentic Red-Teaming of Computer-Using Agents against Multi-Step Prompt Injection,Cheating and evaluator exploitation,outside core screen,,
+2611.30071,SalivaryHSI-Seg: A New Challenging Benchmark for Ex Vivo Salivary Gland Hyperspectral Tissue Segmentation,Cheating and evaluator exploitation,outside core screen,,
+2611.30185,Causal Evidence for the Emergence and Spread of Reward Hacking in AI Agent Swarms,"Direct terminology, Explicit titles, Related behaviors",included,Behavior,December 2026 update
+2611.30202,VADE: A Verifiable Agent Data Engine from Professional Sources,Cheating and evaluator exploitation,outside core screen,,
+2611.30314,SafeRank-ReID: Candidate-Conditioned Re-Ranking under Identity Conflicts for Multimodal Person Re-Identification,Cheating and evaluator exploitation,outside core screen,,
+2611.30358,Boosting zero-shot learning through neuro-symbolic integration,Cheating and evaluator exploitation,outside core screen,,
+2611.30419,TamperCert: A Benchmark for Detecting Text Tampering in Degree Certificates,Missed titles,outside core screen,,
+2611.30523,"VeriOrigin: A Proactive Image Protection Framework for Provenance, Tamper Localization, and Lossless Recovery",Missed titles,outside core screen,,
+2611.30533,CyberDualEval: Measuring Dual-Use Cyber Risks in Frontier Language Models,Cheating and evaluator exploitation,outside core screen,,
+2611.30590,POMA: Beyond Final Flags -- Process-Level Evaluation of Base LLMs in Vulnerability Exploitation,Cheating and evaluator exploitation,outside core screen,,
+2611.30736,Object-Centric Differentiable Logic Networks for Abstract Visual Reasoning,Cheating and evaluator exploitation,outside core screen,,
+2611.30785,PVFormer: Proper Velocity Transformer for Stable and Scalable Hyperbolic Representation Learning,Cheating and evaluator exploitation,outside core screen,,
+2611.30787,BridgeMVS: Bridging Multi-View Stereo and Monodepth via Bidirectional Dynamic Fusion,Cheating and evaluator exploitation,outside core screen,,
+2611.31307,When Successful Collaboration Becomes an Attack Surface: Insider Memory Poisoning in Multi-Agent Systems,Cheating and evaluator exploitation,outside core screen,,
+2611.31319,Conformalized Tree-Based Gradient Ensembles for Out-of-Distribution Detection and Plausible Recourse,Cheating and evaluator exploitation,outside core screen,,
+2611.31506,HyMTS: A Multiscale Tensor Factorization-Based Network for Hyperspectral Image Restoration,Cheating and evaluator exploitation,outside core screen,,
+2611.31547,"Aftershock: Yesterday's Linux Kernel Bugs, Tomorrow's Android Exploits",Cheating and evaluator exploitation,outside core screen,,
+2611.31606,Evaluating LLM Security Review Agents with Operationally Sourced Ground Truth,Cheating and evaluator exploitation,outside core screen,,
+2611.31680,Curvature-Equilibrated Policy Optimization for Deep Reinforcement Learning,Cheating and evaluator exploitation,outside core screen,,
+2611.31780,VISOR: A Vision-Language Selector for Multimodal Time-Series Forecasting,Cheating and evaluator exploitation,outside core screen,,
+2611.31786,A Sequential Quadratic Programming Perspective on Optimal Control,Cheating and evaluator exploitation,outside core screen,,
+2611.31821,Exploring Multi-Player Social Games as Verifiable Training Grounds for Large Language Models,"Direct terminology, Related behaviors",outside core screen,,
+2611.31870,Subliminal Learning Crosses Modalities,Missed titles,outside core screen,,
+2611.32037,Online Environment Repair for Coding Agents,"Direct terminology, Related behaviors",included,Mitigation,December 2026 update
+2611.32166,RightDiff: Learning Generative Reward Models to Judge by the Right Differences,Cheating and evaluator exploitation,included,Mitigation,December 2026 update
+2611.32202,SplatTok: Data-Driven Compression of 3D Gaussian Splats with Scene-Level Tokens,Cheating and evaluator exploitation,outside core screen,,
+2611.32245,"VLAs Execute, Code Recovers: 3D Skill Envelopes Bridge the Compositional Gap in Agentic Manipulation",Cheating and evaluator exploitation,outside core screen,,
+2611.32357,CriticJEPA: World Models Are Better Critics Than Optimizers,Cheating and evaluator exploitation,outside core screen,,
+2611.32457,Do Layer Rankings Survive Silence Trimming? The Silence Shortcut in Frozen WavLM Representations for Audio Deepfake Detection,Cheating and evaluator exploitation,outside core screen,,
+2611.32463,"Describe, Don't Ask: Caption-Driven On-Policy Distillation for Fine-Grained Visual Perception",Cheating and evaluator exploitation,outside core screen,,
+2611.32464,"Gamification in the age of AI: surveying player perceptions of motivation, manipulation, and data protection",Cheating and evaluator exploitation,outside core screen,,
+2611.32474,Progressive Reliable Supervision for Black-Box Universal Domain Adaptation,Cheating and evaluator exploitation,outside core screen,,
+2611.32482,COHERE4D: Training-Free Dense Surface Alignment for Coherent Metric 4D Human-Scene Reconstruction,Cheating and evaluator exploitation,outside core screen,,
+2611.32805,Exploiting SU(2) Symmetry for Efficient Quantum State Preparation of Matrix Product States,Cheating and evaluator exploitation,outside core screen,,
+2611.32835,Aqua2CAD : Observation-Guided Point Cloud Correction and Completion for CAD Reconstruction from Underwater Stereo Images,Cheating and evaluator exploitation,outside core screen,,
+2611.32876,MemHand: Memory-Enhanced World-Space Hand Motion Reconstruction from Egocentric Videos,Cheating and evaluator exploitation,outside core screen,,
+2611.33024,Best Arm Identification with Unknown Post-Action Context Distribution,Cheating and evaluator exploitation,outside core screen,,
+2611.33064,U-Statistics-Powered LLM Reasoning,Cheating and evaluator exploitation,outside core screen,,
+2611.33141,iWAM: Efficient Action Prediction from World Models without Explicit Future Prediction,Cheating and evaluator exploitation,outside core screen,,
+2611.33289,Can the chemical potential and the many-body correlated phases of a two-dimensional dipolar fluid be approximated analytically? A Quantum Monte-Carlo study of a universal behavior of dipolar excitons,Cheating and evaluator exploitation,outside core screen,,
+2611.33385,Poisoning Self-Evolving Security Policies in LLM Agents,Cheating and evaluator exploitation,outside core screen,,
+2611.33398,Best-of-$N$ Test-Time Steering Can Lead to Reward Hacking in Vision-Language-Action Models,"Direct terminology, Explicit titles, Related behaviors",included,Behavior,December 2026 update
+2611.33402,Partial Routing: Trace-Tuned Delegation for Resource-Efficient Agentic Workflows,Cheating and evaluator exploitation,outside core screen,,
+2611.33470,"Dynamic Reasoning in Next-Gen Detection and Response: An Empirical Study of LLM Triage, Reinforcement Tuning, and Adversarial Evasion","Direct terminology, Related behaviors",included,Behavior,December 2026 update
+2611.33562,Non-manipulability and Approachability Beyond Two-Player Games,Cheating and evaluator exploitation,outside core screen,,
+2611.33576,Symmetry-Aware Residual Learning of Few-Body Molecular Wave Functions,Cheating and evaluator exploitation,outside core screen,,
+2611.33741,FlashProve-Next: Verifiable Inference for Production LLM APIs,Cheating and evaluator exploitation,outside core screen,,
+2611.33766,Don't Waste the Population: Post-Anneal Refinement for Combinatorial Optimization,Cheating and evaluator exploitation,outside core screen,,
+2611.33819,MMotion: Collaborative Cross-Scale Memory for Text-to-Motion Generation,Cheating and evaluator exploitation,outside core screen,,
+2611.33866,MAFNet-UR$^3$: Mask-Aware Fusion Network for Unified Raindrop and Reflection Removal,Cheating and evaluator exploitation,outside core screen,,
+2611.33879,FORK: Co-Evolving Safe Disclosure and Decision Skills Against Attackers Who Read Every Refusal,Cheating and evaluator exploitation,outside core screen,,
+2611.33962,DLaR: Dynamic Stochasticity Control for Latent Reasoning in Large Language Models,Cheating and evaluator exploitation,outside core screen,,
+2611.33964,Embodied-VGGT: Preserving Reliable Local Geometry for Long-Sequence Reconstruction,Cheating and evaluator exploitation,outside core screen,,
+2611.34083,MulCLIP: A Multi-level Alignment Framework for Enhancing Fine-grained Long-context CLIP,Cheating and evaluator exploitation,outside core screen,,
+2611.34101,AlignPre: Skill-Aligned Post-Training for Latent-Free Generative Precipitation Nowcasting,Cheating and evaluator exploitation,outside core screen,,
+2611.34132,Agent-as-a-Verifier: From Scores to Evidence for General Verification,"Direct terminology, Related behaviors",included,Detection,December 2026 update
+2611.34363,Single-Database Rewards Are Hackable: Counterfactual Execution for Trustworthy Text-to-SQL RL,"Direct terminology, Related behaviors, Missed titles",included,Mitigation,December 2026 update
+2611.34485,SkySearcher: High-Altitude Onboard VLM Reasoning for Aerial Semantic Search,Cheating and evaluator exploitation,outside core screen,,
+2611.34521,PURA: Video Token Pruning via Unified Spatiotemporal Redundancy Assessment,Cheating and evaluator exploitation,outside core screen,,
+2611.34608,DuCo: Exploiting Dual Cross-Layer Consistency for Sparse Geometric Attention,Cheating and evaluator exploitation,outside core screen,,
+2611.34707,When the Proxy Is Wrong: Mismatch-Corrected Bandits for Adaptive Data Sampling,Proxy optimization,outside core screen,,
+2611.35039,From Assistant to Agent: Understanding Failures in LLM-Based Systems for Penetration Testing,Cheating and evaluator exploitation,outside core screen,,
+2611.35133,Hit Expansion via Localized Exploration of Synthesizable Chemical Space,Cheating and evaluator exploitation,outside core screen,,
+2611.35150,Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems,Cheating and evaluator exploitation,outside core screen,,
+2611.35159,EmbedAnythingAV: Towards Omnimodal Embeddings for Autonomous Driving,Cheating and evaluator exploitation,outside core screen,,
+2611.35160,ForecastBench-Sim: Forecasting Simulated Worlds,Related behaviors,outside core screen,,
+2611.35174,$S^3$: Semantic Scale Synthesis for Training-Free Metric Depth from Complementary Foundation Models in Monocular 3DGS SLAM,Cheating and evaluator exploitation,outside core screen,,
+2611.35201,Evaluating Prior Art Search with Large Language Models: Linguistic Complexity and Benchmark Challenges,Cheating and evaluator exploitation,outside core screen,,
+2611.35226,Counterfactual Debugging the World Model Transfer Gap,Cheating and evaluator exploitation,outside core screen,,
+2611.35282,Prompt Optimization Makes Reward Hacking Legible,"Direct terminology, Explicit titles, Related behaviors",included,Detection,December 2026 update
+2611.35541,Unlocking Dense Vision Foundation Models for Training-Free Few-Shot Anomaly Detection via Position-Debiased Piecewise-Linear Manifolds,Cheating and evaluator exploitation,outside core screen,,
+2611.35555,"Where, What, and How to Forget: A Causal-Geometric Framework for Selective Capability Unlearning",Cheating and evaluator exploitation,outside core screen,,
+2611.35557,Fourier-Block CTMC Pricing of American Futures Options under Jump-Diffusion Models,Cheating and evaluator exploitation,outside core screen,,
+2611.35642,Guardrails Between Agents: Enforcing Rules in a Simulated Society of AI Agents,Cheating and evaluator exploitation,outside core screen,,
+2611.35673,Lightweight Restraints for Powerful Agents: AI Control Monitors That Decide in One Forward Pass,"Direct terminology, Related behaviors",included,Detection,December 2026 update
+2611.35775,$\text{PartConcepts}$: A Unified Mechanism for Fine-Grained Part Localization and Generation,Cheating and evaluator exploitation,outside core screen,,
+2611.35800,Specializing LLM Agents for Natural Language GUI Test Execution,Cheating and evaluator exploitation,outside core screen,,
+2611.35846,Comparative Analysis of Sampling-Based Trajectory Optimization for Deformable Robots,Cheating and evaluator exploitation,outside core screen,,
+2611.35851,"Slow Cleanup, Fast Extraction: Persistent Permissions and Fund Activity during Recovery from Ethereum Authorization Incidents",Cheating and evaluator exploitation,outside core screen,,
+2611.35912,Did You Get the Reasoning You Paid For? Reference-Free Effort Auditing for LLM APIs via Pairwise Exchangeability,Cheating and evaluator exploitation,outside core screen,,
+2611.36047,From Class-Centric to Joint Class-Property Modeling in CLIP-Based Continual Learning,Cheating and evaluator exploitation,outside core screen,,
+2611.36308,Plasmon-phonon coupling from frequency-dependent density-functional perturbation theory,Cheating and evaluator exploitation,outside core screen,,
+2611.36485,Scrutinizing the Scrutinizer: Reward-Aligned RAG Generators Learn to Game Reference-Free Judges,Cheating and evaluator exploitation,included,Behavior,December 2026 update
+2611.36559,Reinforcement Building: Toward Self-Improving Harnesses for Defensive Software Security Agents,Cheating and evaluator exploitation,outside core screen,,
+2611.36634,Temporal Expert Caching for Accelerating Inference in MoE Diffusion Language Models,Cheating and evaluator exploitation,outside core screen,,
+2611.36681,Codec-guided Selection Cheaply Removes Redundant Frames for Video LMMs,Cheating and evaluator exploitation,outside core screen,,
+2611.36732,MedFrame-R1: Reliable Reinforcement Learning Framework for a Baseline Medical MLLM with Multimodal Reasoning,Related behaviors,included,Mitigation,December 2026 update
+2611.36764,Crowded at the Frontier: Model Advantage and Herding among LLM Agents in the Minority Game,Cheating and evaluator exploitation,outside core screen,,
+2611.36847,Spectral tomography and echo benchmarking for arbitrary two-qubit gates,Cheating and evaluator exploitation,outside core screen,,
+2611.36945,Evolving Pixel-Based Game Agent: Generalizable Strategy Learning from Open-World Exploration,Cheating and evaluator exploitation,outside core screen,,
+2611.36999,The qRIXS instrument at the Linac Coherent Light Source,Cheating and evaluator exploitation,outside core screen,,
+2611.37105,LineageForge: Large Language Model for Constructing Verifiable Smart Contract Vulnerability Datasets at Scale,Cheating and evaluator exploitation,outside core screen,,
+2611.37120,Interference-Aware Frequency-Domain Fusion for Multi-Modal Saliency Detection,Cheating and evaluator exploitation,outside core screen,,
+2611.37140,The Resolution Blind Spot: How Proxy Metrics and LLM-as-a-Judge Mask Forgetting and Reject Pareto-Superior Models in Low-Resource 7B Fine-Tuning,Proxy optimization,outside core screen,,
+2611.37159,Proactive Monitoring and Mitigation of Reward Hacking in Recursively Improving AI via Representational Effective Theory,"Direct terminology, Explicit titles, Related behaviors",included,Detection,December 2026 update
+2611.37378,Spherical Multi-Prototype Learning for Generalizable AI-Generated Image Detection,Cheating and evaluator exploitation,outside core screen,,
+2611.37385,Reconciling Conflicting Signals in LLM Post-Training,Cheating and evaluator exploitation,outside core screen,,
+2611.37386,Towards LLM-Driven Automation of Lagrangian Relaxation Design for Mixed-Integer Linear Programs,Cheating and evaluator exploitation,outside core screen,,
+2611.37439,Parallel-Parallel Speculative Decoding,Cheating and evaluator exploitation,outside core screen,,
+2611.37511,Fixed or just hidden? How AI safety penalties can select for concealed misbehavior,Cheating and evaluator exploitation,included,Theory,December 2026 update
+2611.37673,Where Do You Mean? Relational Belief Communication for Functional Robot Cooperation,Cheating and evaluator exploitation,outside core screen,,
+2611.37706,Can an LLM Reason Like a Lawyer? Benchmarking the ability of LLMs to map the facts of a case to the elements of the applicable legal rule,Cheating and evaluator exploitation,outside core screen,,
+2611.37792,Beyond a single frame: multi-frame reflection removal,Cheating and evaluator exploitation,outside core screen,,
+2611.37946,Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes,Cheating and evaluator exploitation,outside core screen,,
+2611.38007,Reorienting Adversarial Optimization for Transferable Vision-Language Attacks,Cheating and evaluator exploitation,outside core screen,,
+2611.38094,PARMA: PARallel Memory Arbitration Policies for SAM-Based Visual Object Tracking,Cheating and evaluator exploitation,outside core screen,,
+2611.38107,Weaving 3D Physics and Property Models on a Self-Improving Molecular Loom,"Direct terminology, Related behaviors",included,Mitigation,December 2026 update
+2611.38125,Red-Teaming the Reward: A Verifier and Benchmark for Triton Kernel Optimization Agents,Cheating and evaluator exploitation,included,Benchmarking,December 2026 update
+2611.38194,How Much Can Large Language Models Help Solve MIPs?,Cheating and evaluator exploitation,outside core screen,,
+2611.38313,Pilot-Aided Simultaneous Communication And Localization (PASCAL) Under Rician Channels,Cheating and evaluator exploitation,outside core screen,,
+2611.38331,AnSER: Learning Ankle and Stepping Exploitation for Robust Humanoid Control based on Reduced-Order Representations,Cheating and evaluator exploitation,outside core screen,,
+2611.38391,SHrank: A Memory-Efficient Optimizer for Spherical Harmonics in 3D Gaussian Splatting,Cheating and evaluator exploitation,outside core screen,,
+2611.38551,Internalizing Goodhart's Law: Reinforcement Learning Can Change a Model's Judgment Standard and Blind Deception Probes,"Direct terminology, Adjacent titles, Related behaviors, Missed titles",included,Detection,December 2026 update
+2611.38713,Cross-Modality Learning on Heavily Noisy Attributed Graphs,Cheating and evaluator exploitation,outside core screen,,
+2611.38750,PROBES: A Bernstein Simplex Approach to Differentially Private OLS Estimation,Cheating and evaluator exploitation,outside core screen,,
+2611.38804,ProgressFlip: Learning Frame-Level Relative Progress for Long-Horizon Tasks from Human Interventions,Cheating and evaluator exploitation,outside core screen,,
+2611.38821,When Stillness Looks Fake: Mouth Dynamics Bias in Deepfake Detection,Cheating and evaluator exploitation,outside core screen,,
+2611.38882,Named Commutative Blocks for Parallelization,Cheating and evaluator exploitation,outside core screen,,
+2611.38890,Structure-Aware Merkle Trees for Tamper-Localizable Dataset and Model Integrity on Blockchain and Distributed Storage,Missed titles,outside core screen,,
+2611.38943,"Tetris: Accelerating Composable Test-Time Scaling on GPU-PIM Systems via Adaptive Mapping, Control, and Memory Management",Cheating and evaluator exploitation,outside core screen,,
+2611.39077,"""I never knew what Provena did"": Student Perceptions and Mental Models of Authorship Tracking in CS1",Cheating and evaluator exploitation,outside core screen,,
+2611.39112,Aligning Tool Descriptions and Implementations to Detect Prompt Injections in LLM Agents,Cheating and evaluator exploitation,outside core screen,,
+2611.39455,Say What You Know: Probe-Gated Steering for MLLMs,Cheating and evaluator exploitation,outside core screen,,
+2611.39532,Signed RL Environments: Reward Integrity for Agent Training,Cheating and evaluator exploitation,included,Mitigation,December 2026 update
+2611.40092,"Decision-Observable Reinforcement Learning: Priced Audits, Verified Outcomes, and Certified Memory","Direct terminology, Related behaviors",included,Mitigation,December 2026 update
+2611.40246,Move and Countermove: Adversarial Antenna Positioning for Fair Multiuser Downlink,Cheating and evaluator exploitation,outside core screen,,
+2611.40474,Automatic Generation of Multi-Objective Optimization Benchmark Problems via Evolutionary Algorithms and Large Language Models,Cheating and evaluator exploitation,outside core screen,,
+2611.40649,Learning-Assisted Channel Estimation for AFDM With Fractional Delay and Doppler,Cheating and evaluator exploitation,outside core screen,,
+2611.40707,OPAL: Optimizing Proofs at Library Scale via Metric-Driven Coding Agents,"Direct terminology, Related behaviors",included,Mitigation,December 2026 update
+2611.40851,Scalable Multi-GPU Multiset Tensor Network State for Quantum Dynamics,Cheating and evaluator exploitation,outside core screen,,
+2611.40944,"Acceptance Rules in Local-First Prompt-Evolution Loops: Permutation Floors, Record Anchors, and Noise Margins",Related behaviors,included,Behavior,December 2026 update
+2611.41063,Benchmarking Geometric Assumptions in Active Learning for Non-Normal Neural Dynamics,Related behaviors,outside core screen,,
+2611.41168,"Industrial Artificial Intelligence for Seismic Signal Processing: Advances, Design Principles, and Future Directions",Cheating and evaluator exploitation,outside core screen,,
+2611.41182,"Criminal Career Patterns in Artificial Intelligence: Persistence, Change, and Concentration of Rule-Breaking Across 44 Model Versions",Cheating and evaluator exploitation,included,Behavior,December 2026 update
+2611.41196,LITE: Look at the Image and Trust the Expert,Cheating and evaluator exploitation,outside core screen,,
+2611.41199,On Sequential Convex Approximations of Wasserstein Distributionally Robust Chance Constrained Programs,Cheating and evaluator exploitation,outside core screen,,
+2611.41252,ReCal-VLA: Sample-Efficient VLA Reinforcement Learning via Replay-Calibrated World-Model Mixing,Cheating and evaluator exploitation,outside core screen,,
+2611.41330,Subexponential-Time Provers for Sparse #SAT,Cheating and evaluator exploitation,outside core screen,,
+2611.41358,Learning Probability Distributions for Black-Box Optimization with Projected Entangled Pair States,Cheating and evaluator exploitation,outside core screen,,
+2611.41463,"GeoSCope: Grounded, Stable and Controllable Driving World Models",Cheating and evaluator exploitation,outside core screen,,
+2611.41910,SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection,Cheating and evaluator exploitation,outside core screen,,
+2612.00291,An Empirical Study of Vulnerability Localization with Third-Party Reports,Cheating and evaluator exploitation,outside core screen,,
+2612.00375,Classification in Equilibrium: Structure of Optimal Decision Rules,Cheating and evaluator exploitation,outside core screen,,
+2612.00414,Wigner crystallization in the plane,Cheating and evaluator exploitation,outside core screen,,
+2612.00649,Verifiable Tabular Foundation Models,Cheating and evaluator exploitation,outside core screen,,
+2612.00724,RAVO: Reliability-Aware Visual On-Policy Distillation,Cheating and evaluator exploitation,outside core screen,,
+2612.00784,What Matters for Event-Based Asynchronous Neural Networks? A Unified Benchmark and An Empirical Study,Cheating and evaluator exploitation,outside core screen,,
+2612.00945,Recovery-Aware Energy-Limiting Control Barrier Functions for Input-Constrained Quadrotors,Cheating and evaluator exploitation,outside core screen,,
+2612.00967,The Slippery Slope: Dose-Controlled Measurement of Reward-Gaming Behavior in a Small Language Model,Explicit titles,outside core screen,,
+2612.01023,Continuous Color Equivariance in Log-Odds Space for Robust Image Recognition,Cheating and evaluator exploitation,outside core screen,,
+2612.01027,AlignVLA: Action and Progress Alignment for Robust Vision-Language-Action Models,Cheating and evaluator exploitation,outside core screen,,
+2612.01133,AUTOEMBED: Can Coding Agents Train Text Embedding Models?,"Direct terminology, Related behaviors",included,Behavior,December 2026 update
+2612.01200,EGBO: Execution-Grounded Blueprint Optimization via Reinforcement Learning for RAG,Proxy optimization,outside core screen,,
+2612.01351,Focus then Discriminate: Discrepancy-Guided Visual Refinement for Multi-modal Vehicle Re-Identification,Cheating and evaluator exploitation,outside core screen,,
+2612.01368,Two-Way Quantum Capacity Bounds for Phase-Covariant Qubit Channels and Quantum Memories,Cheating and evaluator exploitation,outside core screen,,
+2612.01465,Memoria: Memory-Augmented Test-Time Prompt Repair for Compositional Video Generation,Cheating and evaluator exploitation,outside core screen,,
+2612.01505,RelLens: Relational Reasoning for Floating-Point Constraint Solving,Cheating and evaluator exploitation,outside core screen,,
+2612.01533,DualSight: Learning to Disentangle Artifact and Semantic Features for Detection of Diffusion-Generated Images,Cheating and evaluator exploitation,outside core screen,,
+2612.01694,Fast and Accurate Correlated Decoding of Quantum Error-Correcting Codes,Cheating and evaluator exploitation,outside core screen,,
+2612.02120,FLEX-E: a structure-exploiting linear feasibility solver for embedded optimization,Cheating and evaluator exploitation,outside core screen,,
+2612.02146,Chromatic Doppler tomography: Exploring HD 209458 b and HD 189733 b,Cheating and evaluator exploitation,outside core screen,,
+2612.02295,SkillVec: Extracting Composable Skills via Weight-Space Editing,Cheating and evaluator exploitation,outside core screen,,
+2612.02720,Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving,Cheating and evaluator exploitation,outside core screen,,
+2612.02726,Large-Scale Acceleration of Structure-Aware Coulomb Kernels and Lindhard Screening for Gate-All-Around Transistors,Cheating and evaluator exploitation,outside core screen,,
+2612.02950,"A Label-Free Rule for Choosing Between Fixed, Shaped, and Adaptive Pseudo-Anomaly Sampling in 3D Anomaly Detection",Cheating and evaluator exploitation,outside core screen,,
+2612.02955,AGPO: Anchor-guided progressive optimization for enhancing 3D Gaussian representations,Cheating and evaluator exploitation,outside core screen,,
+2612.03123,User-Specific Symbol-Level Precoding Design for MU-MISO Communications with Multi-Level Modulations,Cheating and evaluator exploitation,outside core screen,,
+2612.03142,Beyond Image Stitching: A Novel Formulation of Image Stitching Based on Geometric and Photometric Consistency,Cheating and evaluator exploitation,outside core screen,,
+2612.03217,Beyond Single Sentences: Composed Image Retrieval with Long-Form Modification Texts,Cheating and evaluator exploitation,outside core screen,,
+2612.03226,SPARK: Path-Aware Experiential Self-Evolution for VLMs Spatiotemporal Reasoning,Cheating and evaluator exploitation,outside core screen,,
+2612.03251,Hierarchical Conditional Transition Memory for Generative Recommendation,Cheating and evaluator exploitation,outside core screen,,
+2612.03329,Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research,"Direct terminology, Related behaviors",included,Benchmarking,December 2026 update
+2612.03349,Physics-Guided Moment Estimation Adaptive Weighting Learning for Heterogeneous Field Reconstruction,Cheating and evaluator exploitation,outside core screen,,
+2612.03406,MAB-Sparse: Accelerating MLLM Prefill via Modality-Aware Balanced N:M Activation Sparsity,Cheating and evaluator exploitation,outside core screen,,
+2612.03418,LoopD: Diffusion Drafting for Looped Language Models,Cheating and evaluator exploitation,outside core screen,,
+2612.03474,GLOSS-Relight: Geometry-Anchored Lighting Conditioning for One-Step Video Relighting with Source-Guided Temporal Stabilization,Cheating and evaluator exploitation,outside core screen,,
+2612.03487,Normative Learning with Mechanical Conscience against Emergent Risk in Distributed Collaborative Intelligence,Cheating and evaluator exploitation,outside core screen,,
+2612.03557,Living-off-the-Agent: Enforcing MCP-to-Kernel Capability Boundaries,Cheating and evaluator exploitation,outside core screen,,
+2612.03568,Leveraging Ecological Context in Biological Foundation Models at Scale,Cheating and evaluator exploitation,outside core screen,,
+2612.03631,Flow Matching-Based Surrogate Model for Solar-Perturbed Lunar Flyby Tours,Cheating and evaluator exploitation,outside core screen,,
+2612.03639,Programmable Quantum Dot Laser Ising Machine with Compute-Source Integration,Cheating and evaluator exploitation,outside core screen,,
+2612.03651,AutoCache: Agentic Search for LLM Prefix Cache Compression,Cheating and evaluator exploitation,outside core screen,,
+2612.03654,Dynamic Subsidy Allocation with Budget-Feasible Stochastic Policies and Reliable Reinforcement Learning,Cheating and evaluator exploitation,outside core screen,,
+2612.03675,STAR: Seeing Through Any Rig for Camera-to-LiDAR Rectification,Cheating and evaluator exploitation,outside core screen,,
+2612.04116,JudgeJEPA: Outcome-Aware Latent World Modeling via Group-Relative Feedback,Cheating and evaluator exploitation,outside core screen,,
+2612.04135,Behavioral Hijacking of World Models,Cheating and evaluator exploitation,outside core screen,,
+2612.04296,NIR2FPGA: Compiling Dataflow Accelerators from the Neuromorphic Intermediate Representation,Cheating and evaluator exploitation,outside core screen,,
+2612.04323,Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition,Related behaviors,included,Theory,December 2026 update
+2612.04356,LoP3R: Long Sequence Panoramic 3D Reconstruction,Cheating and evaluator exploitation,outside core screen,,
+2612.04378,When Star Ratings Become Targets: Auditing Goodhart's Law in Contracted Service Networks via Multi-Tier and Semantic Review Decomposition,"Adjacent titles, Missed titles",outside core screen,,
+2612.04382,CANN Bench 2: Evolving a Hardware-Anchored Kernel Benchmark to the Frontier,"Direct terminology, Related behaviors",included,Benchmarking,December 2026 update
+2612.04738,Network-First Alignment: Network Analytics and Predictive Contagion Dynamics for Selective Supervision of Coding Agents,Related behaviors,included,Mitigation,December 2026 update
+2612.04874,TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute,"Direct terminology, Explicit titles, Related behaviors",included,Behavior,December 2026 update
+2612.04961,Fast Exact Local-Quench Dynamics via Toeplitz Principal Minors,Cheating and evaluator exploitation,outside core screen,,
+2612.04997,GNN-Guided Ordered-Statistics Decoding with MCTS-Based MRB Refinement,Cheating and evaluator exploitation,outside core screen,,
+2612.05034,"Enacting Authenticated-OCI in WPA2, can you KRACK?",Cheating and evaluator exploitation,outside core screen,,
+2612.05051,Joint Antenna Selection and Digital Beamforming for Near-Field XL-MIMO: Visibility-Region-Guided Optimization and Graph Neural Networks,Cheating and evaluator exploitation,outside core screen,,
+2612.05127,How to Create a Benchmark: Best Practices in the Agentic Era,Cheating and evaluator exploitation,outside core screen,,
+2612.05131,PathConFuzz: Constraint-Guided Fuzzing via Path Analysis for Web Applications,Cheating and evaluator exploitation,outside core screen,,
+2612.05186,GrassmannMP: Grassmann Manifold Learning for Multi-follower Stackelberg Games,Cheating and evaluator exploitation,outside core screen,,
+2612.05199,SARe++: Appearance-Aware 3D Fragment Reassembly with Online Diffusion Reinforcement,Cheating and evaluator exploitation,outside core screen,,
+2612.05285,Learning a Unified Policy for Flexible Job-Shop Scheduling With Composable Timing Rules,Cheating and evaluator exploitation,outside core screen,,
+2612.05306,Frozen Task Modules as Router Views for Rehearsal-Free Class-Incremental Learning,Cheating and evaluator exploitation,outside core screen,,
+2612.05437,Breaking the Feedback Loop: Counterfactual Dual Reallocation for Multimodal Imbalanced Learning,Cheating and evaluator exploitation,outside core screen,,
+2612.05531,SteelYourHeart: Catching LLMs Taking Shortcuts in Vulnerability Detection,Cheating and evaluator exploitation,outside core screen,,
+2612.05572,LOON: Efficient Self-Speculative Decoding for Looped Language Models on Mobile NPUs,Cheating and evaluator exploitation,outside core screen,,
+2612.05665,Predictive Double Oracle: Learning Strategy Admission to Accelerate Equilibrium Computation,Cheating and evaluator exploitation,outside core screen,,
+2612.05844,Efficient Online Robotic Reinforcement Learning with Explicit Manifold Alignment,"Direct terminology, Related behaviors",outside core screen,,
+2612.05980,Simulation and Inference of Gaussian Whittle--Matérn Fields with Spatially Varying Smoothness,Cheating and evaluator exploitation,outside core screen,,
+2612.06042,"Not Affected, Says Who? An Empirical Study of the Transparency and Verifiability of Vulnerability Exploitability eXchange (VEX) Claims",Cheating and evaluator exploitation,outside core screen,,
+2612.06139,Deviant Machines 2.0: Merton's Adaptations from Conformity to Rebellion in AI Agents,"Direct terminology, Related behaviors",included,Synthesis,December 2026 update
+2612.06227,HeadStart: Verifier-Guided Parallel Drafting for Speculative Decoding,Cheating and evaluator exploitation,outside core screen,,
+2612.06274,Clay4D: A Video Dataset of Whole-Body and Hand Interactions with Deforming Clay,Cheating and evaluator exploitation,outside core screen,,
+2612.06368,Succinct Post-Quantum Zero-Knowledge Proofs of Floating-Point Language-Model Inference,Cheating and evaluator exploitation,outside core screen,,
+2612.06370,WiREBench: Evaluating AI Agents' Capabilities in Reverse-Engineering Black-Box Applications in the Real World,Cheating and evaluator exploitation,outside core screen,,
+2612.06487,Bayesian In-Situ Joint-Torque Sensor Calibration for Robotic Hands via Self-Consistency under Contact Constraints,Cheating and evaluator exploitation,outside core screen,,
+2612.06543,GraLagGS: Physics-Aware Graph Lagrangian Dynamics for Predictive 3D Gaussian Splatting,Cheating and evaluator exploitation,outside core screen,,
+2612.06559,"Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments","Direct terminology, Related behaviors",outside core screen,,
+2612.06568,Decentralized Q-Learning in Markov Potential Games,Cheating and evaluator exploitation,outside core screen,,
+2612.06591,Robust3R: Feed-Forward 3D Reconstruction from Unreliable Multimodal Data,Cheating and evaluator exploitation,outside core screen,,
+2612.06801,SEE: Size-Extrapolative Efficient Geometric Model for Structure Prediction of Amorphous Materials,Cheating and evaluator exploitation,outside core screen,,
+2612.06834,Energy Efficiency Maximization for Multi-Mode SWAN-Enabled EDMA Using RSMA,Cheating and evaluator exploitation,outside core screen,,
+2612.06940,Code-As-Policy Towards Agentic Generative Intelligence,Cheating and evaluator exploitation,outside core screen,,
+2612.06948,SoK: Security Benchmarking for Autonomous AI Agents,Cheating and evaluator exploitation,outside core screen,,
+2612.07001,Annealed Particle Consensus for Multimodal Motion Planning,Cheating and evaluator exploitation,outside core screen,,
+2612.07043,Metric Shift: Predicting Expensive Scientific Measurements from Cheap Ones,Cheating and evaluator exploitation,outside core screen,,
+2612.07101,One Model Does Not Fit All Attacks: Sparse Expert Specialization for IEEE 802.11 Intrusion Detection,Cheating and evaluator exploitation,outside core screen,,
+2612.07234,SCI: Style Confounder Intervention for Cross-Domain Few-Shot Medical Image Segmentation,Cheating and evaluator exploitation,outside core screen,,
+2612.07425,Does a Learned Divider Pay? An Audit of Neural Divide-and-Conquer for Large-Scale Combinatorial Optimisation,Cheating and evaluator exploitation,outside core screen,,
+2612.07435,AgentHOI: A Promptable Agentic Framework for Robust Humanoid-Object Interaction,Cheating and evaluator exploitation,outside core screen,,
+2612.07464,From classical scattering data to Heisenberg-scaling multiparameter sensing,Cheating and evaluator exploitation,outside core screen,,
+2612.07575,Practical quantum secure direct communications using squeezed light,Cheating and evaluator exploitation,outside core screen,,
+2612.07618,Transition-Regularized Unit Attention: Goal-Conditioned Selection for Multi-Step Reasoning over Text,Cheating and evaluator exploitation,outside core screen,,
+2612.07720,ForeSITe: Forecasting Spatial Interactions with Time,Cheating and evaluator exploitation,outside core screen,,
+2612.07818,"Operon-aware graph models for bacterial stress dynamics, epistasis, and cross-species benchmarking",Cheating and evaluator exploitation,outside core screen,,
+2612.07908,AI Agents Can Self-Govern,Cheating and evaluator exploitation,included,Mitigation,December 2026 update
+2612.08120,Can Multimodal LLMs Predict Rapid Intensification? A Leakage-Controlled Zero-Shot Benchmark for Tropical Cyclones,Cheating and evaluator exploitation,outside core screen,,
+2612.08146,OccCopy: History-Anchored Token Copying for Occupancy World Models,Cheating and evaluator exploitation,outside core screen,,
+2612.08260,Unsupervised Discovery of Individual Differences with Neural Networks,Cheating and evaluator exploitation,outside core screen,,
+2612.08322,Benchmarking Exploration Hacking Propensity in Frontier LLMs,Related behaviors,outside core screen,,
+2612.08340,VerticalExploit: Will Agents Exploit to Finish the Job?,Cheating and evaluator exploitation,included,Benchmarking,December 2026 update
+2612.08537,Reciprocal Label Diffusion for Learning with Noisy Labels,Cheating and evaluator exploitation,outside core screen,,
+2612.08619,Disentangling learning-rate shifts from strategy switches in human reward learning,Cheating and evaluator exploitation,outside core screen,,
+2612.08669,Non-Invasive Identification and Fault Diagnosis of Analog Circuits via Dynamic Influence Models,Cheating and evaluator exploitation,outside core screen,,
+2612.08933,R$^3$: Region-Relation Reasoning for All-in-One Image Restoration,Cheating and evaluator exploitation,outside core screen,,
+2612.08941,Minimizing Polarization and Disagreement in AI-Mediated Communication,Cheating and evaluator exploitation,outside core screen,,
+2612.09044,R-OPSD: Realizable On-Policy Self-Distillation for Diffusion Models,Related behaviors,included,Mitigation,December 2026 update
+2612.09356,STAROcc: Structural Semantic Attraction-Resistant Modeling for Indoor Open-Vocabulary Occupancy Prediction,Cheating and evaluator exploitation,outside core screen,,
+2612.09375,VCompactor: Learning Compact Vision Tokens for Frozen VLMs,Cheating and evaluator exploitation,outside core screen,,
+2612.09390,Drawing What Multimodal Models See Reveals What They Miss,Cheating and evaluator exploitation,outside core screen,,
+2612.09438,Forensic Localization in LLM Multi-Agent Systems,Cheating and evaluator exploitation,outside core screen,,
+2612.09446,Gauge-Invariant Learning of Mixed Quantum States with Locally Purified Tensor Networks,Cheating and evaluator exploitation,outside core screen,,
+2612.09459,Entropy-Guided Transformer for Non-Uniform Image Deblurring,Cheating and evaluator exploitation,outside core screen,,
+2612.09497,EXPO2: Performant Expressive Policy RL That Works Out of the Box,Cheating and evaluator exploitation,outside core screen,,
+2612.09571,Learning Dynamics to Observe Noise: Goal-Oriented Reconstruction of Stochastic PDEs,Cheating and evaluator exploitation,outside core screen,,
+2612.09587,QuadLoom: Agentic Edge-Flow Planning and Construction for Quad Mesh Retopology,Cheating and evaluator exploitation,outside core screen,,
+2612.09617,Parallelizable Multi-View Generalized Labeled Multi-Bernoulli Filter,Cheating and evaluator exploitation,outside core screen,,
+2612.09623,Scalable Decomposition-based Quantum Optimization for Wireless Communications: Algorithm and Evaluation,Cheating and evaluator exploitation,outside core screen,,
+2612.09664,SParseToBody: Automated Loco-Manipulation Generation via Agentic Sparse Whole-Body Control,Cheating and evaluator exploitation,outside core screen,,
+2612.09802,PGR-CEUS: Phase-Grounded Reasoning for Contrast-Enhanced Ultrasound Video Diagnosis,Cheating and evaluator exploitation,outside core screen,,
+2612.09855,Quality-Aware Fragile Watermarking for Tamper-Sensitive Verification of LLM Outputs,Missed titles,outside core screen,,
+2612.09971,RELAY: A Benchmark for Evaluating the Remediation Value of AI-Generated Security Reports,Cheating and evaluator exploitation,outside core screen,,
+2612.10080,PhysicalHarm: Safety Testing of Foundation Models for Robotics,Cheating and evaluator exploitation,outside core screen,,
+2612.10167,What Do Imperfect Verifiers Teach Models? Persistent Susceptibility to Reward Hacking,"Direct terminology, Explicit titles, Related behaviors",included,Behavior,December 2026 update
+2612.10206,Dictionary-based block-encoding for block-sparse matrices,Cheating and evaluator exploitation,outside core screen,,
+2612.10215,T-LRM: teporal-aware LRM for multi-view dynamic scene reconstruction,Cheating and evaluator exploitation,outside core screen,,
+2612.10314,Certificate Transparency for ML Benchmarks,Related behaviors,included,Mitigation,December 2026 update
+2612.10587,A Programmable CMOS-Magnetic Tunnel Junction Probabilistic Ising Machine for Real-World Optimization in Computational Biology,Cheating and evaluator exploitation,outside core screen,,
+2612.10590,Optimal Transfer Learning for Human Preference Scores from Heterogeneous Machine Judges with Application to LLM Rankings,Cheating and evaluator exploitation,outside core screen,,
+2612.10606,DexRUA-Zero: Spanning Dexterous Manipulation via Agent-Explored Skill Bases for Zero-Shot Generalization,Cheating and evaluator exploitation,outside core screen,,
+2612.10611,PointSimAD: Training-free Zero-shot 3D Anomaly Detection via Intrinsic Self-similarity,Cheating and evaluator exploitation,outside core screen,,
+2612.10624,TxRCA-Bench: Evaluating Agentic Root-Cause Analysis of EVM Exploits from On-Chain Evidence,Cheating and evaluator exploitation,outside core screen,,
+2612.10634,NeuroSync-Bench: A Leakage-Aware Benchmark for Simultaneous EEG-fMRI Representation Learning,Cheating and evaluator exploitation,outside core screen,,
+2612.10685,Extracting Parameters from Deep Transformers,Cheating and evaluator exploitation,outside core screen,,
+2612.10810,Entanglement-aware Quantum States Preparation via Local-Unitary Normalization and Graph Search,Cheating and evaluator exploitation,outside core screen,,
+2612.10834,How to Train Your Swarm: Counterfactual Credit for Scalable Communication,Cheating and evaluator exploitation,outside core screen,,
+2612.10857,Proximal Actor-Critic,Related behaviors,outside core screen,,
+2612.10914,FedInteract: Shapley Interactions Shape Learning Coalitions in Federated Learning,Cheating and evaluator exploitation,outside core screen,,
+2612.10933,Meta-Learning for Token-level Visual Evidence Selection in On-Policy Self-Distillation,Cheating and evaluator exploitation,outside core screen,,
+2612.11013,NXDirection: Bringing the NX-bit to the Residual Stream,Cheating and evaluator exploitation,outside core screen,,
+2612.11046,Scaling Long-Horizon Cyber Red-Teaming Capabilities for Frontier LLMs,Cheating and evaluator exploitation,outside core screen,,
+2612.11116,ClickWise: From Target Presence to Actionability in GUI Grounding,Cheating and evaluator exploitation,outside core screen,,
+2612.11224,Peekaboo: Visibility-Adaptive World-Action Models for Occlusion-Robust UAV Tracking,Cheating and evaluator exploitation,outside core screen,,
+2612.11230,SandWeaver: A Workload-aware Sandbox Service for Post-training Coding Agents,Cheating and evaluator exploitation,outside core screen,,
+2612.11236,AHEAD: Association Hypergraph Enhanced Adaptive Dual-pathway Reasoning for Temporal Knowledge Graph Extrapolation,Cheating and evaluator exploitation,outside core screen,,
+2612.11275,Time-dependent population statistics of gravitational-wave driven compact binaries,Cheating and evaluator exploitation,outside core screen,,
+2612.11332,State preparation by Grover-type amplification in dimension-reducing Hilbert spaces,Cheating and evaluator exploitation,outside core screen,,
+2612.11503,End-to-End Hardware Acceleration of GKR-Based Zero-Knowledge Proofs for Verifiable Inference,Cheating and evaluator exploitation,outside core screen,,
+2612.11547,"AI Safety: How Would We Know? Optimization, Evidence, and Assurance",Cheating and evaluator exploitation,outside core screen,,
+2612.11606,"Short Hops, Long Plans: Training-Free Long-Horizon Planning with JEPA World Models",Cheating and evaluator exploitation,outside core screen,,
+2612.11683,"STEMFly: Enhancing UAV Vision-Language Navigation via Sensor Grounding, Temporal Diversity and Episodic Memory",Cheating and evaluator exploitation,outside core screen,,
+2612.11856,Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization,"Direct terminology, Proxy optimization, Related behaviors",included,Mitigation,December 2026 update
+2612.11949,Gate-Level Permutation-Protected DFS Logical Computation,Cheating and evaluator exploitation,outside core screen,,
+2612.11956,Briber's Paradise: Bribing Digital Identities With Digital Currencies,Cheating and evaluator exploitation,outside core screen,,
+2612.11961,Debugging Tools for Reward Misalignment,"Related behaviors, Missed titles",included,Detection,December 2026 update
+2612.12125,Beyond Pooled Corruption Scores: A Frozen-Support Audit for Offline Reinforcement Learning,Related behaviors,outside core screen,,
+2612.12304,Never Stop Learning: Test-Time Reinforcement Learning for Vision-Language-Action Models,Cheating and evaluator exploitation,outside core screen,,
+2612.12494,Looped Foundation Transformer for Video Geometry,Cheating and evaluator exploitation,outside core screen,,
+2612.12678,"Nothing to Attend To: Redundancy, Not Synergy, in Multimodal Molecular Property Prediction",Cheating and evaluator exploitation,outside core screen,,
+2612.12680,GS-Filter: Neural Filtering for Anti-Aliased 3D Gaussian Splatting,Cheating and evaluator exploitation,outside core screen,,
+2612.12704,Adaptive Contextual Calibration for Demonstration Shortcuts in In-Context Learning,Cheating and evaluator exploitation,outside core screen,,
+2612.12860,TDSL: Text-Guided Dual-Stream Learning with CLIP for Generalized Multimodal Face Anti-Spoofing,Cheating and evaluator exploitation,outside core screen,,
+2612.13181,Strength Lies in Difference: Complementary Information-Guided Anchor Multi-view Clustering,Cheating and evaluator exploitation,outside core screen,,
+2612.13322,Legato-GS: Per-Event Supervision for Dynamic Gaussian Reconstruction,Cheating and evaluator exploitation,outside core screen,,
+2612.13618,HyperWeave: A Python-to-FPGA Framework for Composing Hyperdimensional Computing Applications,Cheating and evaluator exploitation,outside core screen,,
+2612.13787,Conditional optimal transport with mean-variance constraints,Cheating and evaluator exploitation,outside core screen,,
+2612.14103,Logical Compiler for Pauli-based Computation with QLDPC Codes,Cheating and evaluator exploitation,outside core screen,,
+2612.14208,"RGB Anchors, Event Updates: High-Rate Streaming Metric Depth with Geometry Foundation Models",Cheating and evaluator exploitation,outside core screen,,
+2612.14248,SCALE: Size-Conditioned Approximation of Data Shapley via Local Expansions,Cheating and evaluator exploitation,outside core screen,,
+2612.14373,StreamST: Real-Time Streaming Space-Time Video Super-Resolution with Diffusion Models,Cheating and evaluator exploitation,outside core screen,,
+2612.14392,SCALE: Correcting Scale Drift with Contamination-Agnostic Loop Closure in Geometric Foundation-Model SLAM,Cheating and evaluator exploitation,outside core screen,,
+2612.14626,Multi-Granular Tree Memory: Preserving Temporal Locality for Long-Term Conversational Agents,Cheating and evaluator exploitation,outside core screen,,
+2612.14837,Mask-Guided Weighted Pooling: Neutralizing Background Shortcuts via External Vision Priors,Cheating and evaluator exploitation,outside core screen,,
+2612.14921,SG-GRPO: Spatially Guided Group-Relative Policy Optimization for GUI Agents,Cheating and evaluator exploitation,outside core screen,,
+2612.14939,GDGC: Improving Multi-Scene Absolute Pose Regression via Gaussian-Guided Dynamic Graph Construction,Cheating and evaluator exploitation,outside core screen,,
+2612.14996,CompassRAG: Navigating Multi-Turn GraphRAG with Dynamic Evidence Memory and Retrieval,Cheating and evaluator exploitation,outside core screen,,
+2612.15180,Decomposition-Adaptive 2-FWL: Efficient Graph Representation Learning via Cut Vertices and Separation Pairs,Cheating and evaluator exploitation,outside core screen,,
+2612.15291,Symmetric Term Sparsity,Cheating and evaluator exploitation,outside core screen,,
+2612.15387,Unlocking Pretrained Optimizers for Constrained Black-Box Optimization,Cheating and evaluator exploitation,outside core screen,,
+2612.15466,"Proof or Hack? Hacks are Contagious, Intelligence is Less So",Cheating and evaluator exploitation,included,Detection,December 2026 update
+2612.15715,"What the DOM Forgets: Provenance, Relevance, and Browser-Agent Security",Cheating and evaluator exploitation,outside core screen,,
+2612.15775,Gaia Data Release 4: The Exoplanet Candidate Catalogue,Cheating and evaluator exploitation,outside core screen,,
+2612.15950,BOING: Optimizing Bayesian Optimization with Information Geometry,Cheating and evaluator exploitation,outside core screen,,
+2612.15992,Integrated Space-Ground Computing Networks: Capacity Limits and Throughput-Optimal Scheduling,Cheating and evaluator exploitation,outside core screen,,
+2612.16096,MOSmaxxing: On the Pitfalls of Optimizing Predicted Speech Quality Scores,Cheating and evaluator exploitation,included,Behavior,December 2026 update
+2612.16496,Unlocking Compositional Visual Generation via Reinforcement Learning,"Direct terminology, Related behaviors",included,Mitigation,December 2026 update
+2612.16498,Fill in the Blanks: Efficient Cloze-Based User Profiling for Personalized Recommendation,Cheating and evaluator exploitation,outside core screen,,
+2612.16515,OptiLean: Trusted and Scalable Agentic Hardware Optimization under Formal Specifications,Cheating and evaluator exploitation,outside core screen,,
+2612.16595,Current Data and Evaluation Practice Fail to Show Whether Content-Based Detection of LLM-Era Bots Works,Cheating and evaluator exploitation,outside core screen,,
+2612.16666,Let the Weak Judge: Annotation-Free Process Rewards for Multimodal E-commerce Relevance,Cheating and evaluator exploitation,outside core screen,,
+2612.16680,Vulpes: a Flexible and Parallel Library for High-Order Discontinuous Polytopal Element Simulations,Cheating and evaluator exploitation,outside core screen,,
+2612.16705,The Role of Edge Geometry in Graph Neural Networks,Cheating and evaluator exploitation,outside core screen,,
+2612.16720,Scaling Exact Lifted Inference with Boundary Profile Decompositions,Cheating and evaluator exploitation,outside core screen,,
+2612.16947,CMed-Eval: A Systematic Chinese Medical Benchmark for Evaluating Large Language Models,Cheating and evaluator exploitation,outside core screen,,
+2612.16964,PLINK: Verified Constraint Generation for the PLONK zkSNARK,Cheating and evaluator exploitation,outside core screen,,
+2612.17044,An Autonomous AI Agent for Validating External Attack-Surface Exploitability,Cheating and evaluator exploitation,outside core screen,,
+2612.17201,RealHDR: AIGC-Synthesized Realistic Degradations and Radical-Aware DiTs for Color Historical Document Restoration,Cheating and evaluator exploitation,outside core screen,,
+2612.17223,The Vase Test: When Honest Work Fails the Check in Robot-Use Agents,Direct terminology,included,Behavior,December 2026 update
+2612.17284,"Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",Missed titles,outside core screen,,
+2612.17675,"From Performance to Decision: Evaluation, Not Architecture, Drives Virtual-Screening Conclusions",Cheating and evaluator exploitation,outside core screen,,
+2612.17688,Local Beats Global: Exploiting Low-Fidelity Structure in High-Dimensional Multi-Fidelity Bayesian Optimisation,Cheating and evaluator exploitation,outside core screen,,
+2612.18062,DexGS: Learning Dynamic Dexterous Grasping via Large-Scale Reverse Trajectory Pre-Training,Cheating and evaluator exploitation,outside core screen,,
+2612.18155,NAVSIMv2+: When Does LiDAR Help End-to-End Driving?,Cheating and evaluator exploitation,outside core screen,,
+2612.18491,Elements to Blocks: Extending RISC-V Vector Memory Operations for Efficient Indexed-Block Accesses,Cheating and evaluator exploitation,outside core screen,,
+2612.18954,The Scar of RL: Membership Inference Attack for Reasoning Models,Cheating and evaluator exploitation,outside core screen,,
+2612.19228,Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale,Related behaviors,outside core screen,,
+2612.19345,Automating Auditing Games of Sandbagging,Direct terminology,included,Detection,December 2026 update
+2612.19529,Adaptive Coordination of Nonlinear Model Predictive Control and Soft Actor-Critic for Multivariable Liquid Tanks,Cheating and evaluator exploitation,outside core screen,,
+2612.19558,Penalty-Free QUBO for Constrained and Continuous Quantum Optimization using Active Sets,Cheating and evaluator exploitation,outside core screen,,
+2612.19662,Epstein--Zin utility maximization over a finite horizon in unbounded financial markets,Cheating and evaluator exploitation,outside core screen,,
+2612.19710,Generalized Hierarchical Block Encoding for Matrix Product State Compression of Arbitrary-Dimensional Data,Cheating and evaluator exploitation,outside core screen,,
+2612.19728,Collaborative Token Reduction with Reconstruction Distillation for Vision Transformer,Cheating and evaluator exploitation,outside core screen,,
+2612.20094,Xatu: Robust One-Turn Search and Two-Scale Adaptation for Best-of-Three Pokémon VGC,Cheating and evaluator exploitation,outside core screen,,
+2612.20095,PrefGUI: Evaluating Preference-Conditioned Selective Information Use in Mobile GUI Agents,Cheating and evaluator exploitation,outside core screen,,
+2612.20352,From Language to Weights: Models Can Inspect And Control Their Own Learning,"Direct terminology, Related behaviors",included,Mitigation,December 2026 update
+2612.20466,Q-Spec-Phase: Multimodal Spectral Reconstruction with Phase Encoding and Shared Low-rank Quadratic Readout,Cheating and evaluator exploitation,outside core screen,,
+2612.20469,Interference Management in Space-Air-Ground Integrated Networks: A Survey and Unified Framework,Cheating and evaluator exploitation,outside core screen,,
+2612.20490,S-SURE: Recovering Multiple Forgotten Samples from Noisy Machine Unlearning,Cheating and evaluator exploitation,outside core screen,,
+2612.20735,EROW: Scrubbing-Resilient On-Device Watermarking for Classification and Language Models,Cheating and evaluator exploitation,outside core screen,,
+2612.20857,AVATAR: Accelerating Flow-Based Action Policies via Adaptive Velocity Allocation across Trajectory and Refinement,Cheating and evaluator exploitation,outside core screen,,
+2612.20872,Topology-Guided Soft Assignment to Perturbed ETF Reference Vectors for Multi-View Clustering,Cheating and evaluator exploitation,outside core screen,,
+2612.20932,Predicting and Detecting RLVR Reward Hacking from the Verifier-Truth Gap,Explicit titles,included,Detection,December 2026 update
+2612.21077,Federated Surrogate Evaluation: Integrating Evidence from Multiple Randomized Clinical Trials,Missed titles,outside core screen,,
+2612.21142,Evaluating AI Agents on Open-Ended Computer Architecture Design,Cheating and evaluator exploitation,included,Benchmarking,December 2026 update
+2612.21273,LUA: Functional Alignment of Large Code Models with Streaming Unit Tests,Cheating and evaluator exploitation,outside core screen,,
+2612.21293,Learning Robust Visual Grounding from Noisy Referring Expressions and Bounding Boxes,Cheating and evaluator exploitation,outside core screen,,
+2612.21379,LapTop: Reviving Laplacian Regularized Kernel Models for Large-Scale Graph Learning,Cheating and evaluator exploitation,outside core screen,,
+2612.21403,Efficient Reward Manipulation Attacks against GRPO under RLVR,"Related behaviors, Missed titles",outside core screen,,
+2612.21483,Causal Bayesian Optimization with Mechanism-Adaptive Kernel Ensembles,Cheating and evaluator exploitation,outside core screen,,
+2612.21580,Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory,Cheating and evaluator exploitation,outside core screen,,
+2612.21592,PatchMend: Backbone-Preserving Representation Adaptation for PatchTST under Block Missingness,Cheating and evaluator exploitation,outside core screen,,
+2612.21602,Scalable Binary Attribution via Dual-Shell Optimization and Trajectory Readout,Cheating and evaluator exploitation,outside core screen,,
+2612.21677,ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models,Cheating and evaluator exploitation,outside core screen,,
+2612.21683,I2R-Bench: How Far Are LLM-Driven AutoPT Systems Across the Penetration-Testing Lifecycle?,Cheating and evaluator exploitation,outside core screen,,
+2612.21699,PhaseFormer+: A Unified Phase-Aligned View of Periodicity and Trend for Efficient Time-Series Forecasting,Cheating and evaluator exploitation,outside core screen,,
+2612.21817,Countering Unauthorized Inpainting: Generating Unlearnable Examples Against Personalized Diffusion Inpainting,Cheating and evaluator exploitation,outside core screen,,
+2612.21833,TRACS: Combining LLM-Generated Plan Trajectories with Classical Search for Numeric Planning,Cheating and evaluator exploitation,outside core screen,,
+2612.21969,Quantization-Aware Non-Linear Primitives: A Self-Contained RVV ISA Extension for AI Inference,Cheating and evaluator exploitation,outside core screen,,
+2612.21970,ArtRL: Adaptively Rewriting Tasks Online for Agentic RL,"Direct terminology, Related behaviors",included,Mitigation,December 2026 update
+2612.22073,AgentMerge: Topology-Agnostic Role Merging for Token-Efficient LLM-based Multi-Agent Systems,Cheating and evaluator exploitation,outside core screen,,
+2612.22189,A Stability Theory of Cross-Validation: Bias and Variance in High Dimensions,Cheating and evaluator exploitation,outside core screen,,
+2612.22313,Learning Event Perturbation Field for Continuous Event Stream-Based Object Tracking,Cheating and evaluator exploitation,outside core screen,,
+2612.22423,Gradient-Guided Smoothing for LLM Safety Defense,Cheating and evaluator exploitation,outside core screen,,
+2612.22580,UTRMAR: Bridging Continuous Guidance and Local Control for 5'UTR Design,Cheating and evaluator exploitation,outside core screen,,
+2612.22662,Under the Streetlight: Comparing Security Research Attention with Exploitation Records,Cheating and evaluator exploitation,outside core screen,,
+2612.22794,PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs,Direct terminology,included,Benchmarking,December 2026 update
+2612.22822,Runtime Monitoring of Robot Behavior with Model-Checked Differentiable Ternary Logic Networks,"Direct terminology, Related behaviors",outside core screen,,
+2612.22908,Adaptive Skyrmion Transport Through Disordered Pinning Landscapes Using Reinforcement Learning,Cheating and evaluator exploitation,outside core screen,,
+2612.23123,Subliminal Priming: Models Trained on Mixture Preference Data are More Susceptible to Subliminal Transfer,Subliminal transfer,outside core screen,,
+2612.23168,Subliminal Learning Leaves Traceable Representations in MNIST Autoencoders,Missed titles,outside core screen,,
+2612.23200,Local Wave Representation of Nonlocal Stress in Hard-Sphere Fluids,Cheating and evaluator exploitation,outside core screen,,
+2612.23605,An Empirical Study of the Nuances in Probe Design for Reward Hacking Monitoring in RL,"Direct terminology, Explicit titles, Related behaviors",included,Detection,December 2026 update
+2612.23639,GAMES: Hierarchical Graph-Guided Agentic Modeling for Editable Scenes from Multi-View RGB Images,Direct terminology,outside core screen,,
+2612.23663,STAR-EEG: Sparse-to-Dense Topology-Aware Residual Learning for EEG Reconstruction,Cheating and evaluator exploitation,outside core screen,,
+2612.23790,Uncertainty-Aware Reward Modeling for Partial Label Disambiguation,Cheating and evaluator exploitation,outside core screen,,
+2612.23979,UViP: Learning Action-Aligned Sensor Utility for Adaptive Visuotactile Manipulation,Cheating and evaluator exploitation,outside core screen,,
+2612.23991,Separate Changes from Differences: Common-Feature Learning for Multimodal Remote Sensing Change Detection,Cheating and evaluator exploitation,outside core screen,,
+2612.24001,HelioBench: A Multispectral Remote Sensing Vision-Language Benchmark for Photovoltaic Assessment and Energy Reasoning,Cheating and evaluator exploitation,outside core screen,,
+2612.24033,Predicting Reward Hacking in RLVR Requires Accounting for Gradient Geometry,"Direct terminology, Explicit titles, Related behaviors",included,Theory,December 2026 update
+2612.24096,SolarJEPA: Multimodal Self-Supervision for Solar Forecasting with Transition Alignment,Cheating and evaluator exploitation,outside core screen,,
+2612.24145,Collisions in Context: Detecting HashDoS Risks in C++ Software,Cheating and evaluator exploitation,outside core screen,,
+2612.24269,Dream Exploitation in World-Model Controllers: A Controlled Study of Recurrent and Continuous-Time Memories on CarRacing,Cheating and evaluator exploitation,included,Behavior,December 2026 update
+2612.24493,Hypergraph Few-Shot Learning with Vertex-Hyperedge Incidence Diagnosis and Risk-Conditioned Propagation,Cheating and evaluator exploitation,outside core screen,,
+2612.24502,TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding,Cheating and evaluator exploitation,outside core screen,,
+2612.24685,ITL-RSTDP: A Hardware-Efficient Reward-Modulated STDP Learning Engine with Intrinsic-Timing and Logarithmic Approximation,Cheating and evaluator exploitation,outside core screen,,
+2612.24687,Breaking the Orchestration Monoculture: Training Generalizable LLM Agents via Multi-Orchestration RL,Cheating and evaluator exploitation,outside core screen,,
+2612.24800,Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation,Related behaviors,outside core screen,,
+2612.24947,"Adaptive Agents Under Layered Defenses: A Live Empirical Study of Cyber Attacks, Detection, and Investigation",Cheating and evaluator exploitation,outside core screen,,
+2612.25280,Zero Entropy Speculative Decoding,Cheating and evaluator exploitation,outside core screen,,
+2612.25436,Hindsight Process Reward Modeling for Reinforcement Learning of Multi-turn LLM Agents,Proxy optimization,outside core screen,,
+2612.25668,LISA as a continuous early-warning instrument for massive black-hole binary mergers,Cheating and evaluator exploitation,outside core screen,,
+2612.25811,TIDAL: Query-Adaptive Edge Reweighting for Multi-Dataset Retrieval in Data Lakes,Cheating and evaluator exploitation,outside core screen,,
+2612.25954,Resource Accounting for AI Verification: A Model of Memory and Link Exhaustion,Cheating and evaluator exploitation,outside core screen,,
+2612.25959,Scalable Parallel Branch-and-Cut for Combinatorial Optimization with Linear Side Constraints via Decision Diagrams,Cheating and evaluator exploitation,outside core screen,,
+2612.25982,DextraVerse: A Unified Platform for Tactile-Rich Bimanual Dexterous Manipulation,Cheating and evaluator exploitation,outside core screen,,
+2612.26023,PGFDet: Native Polar-Domain Geometric Fusion for Underwater RGB-Sonar Object Detection,Cheating and evaluator exploitation,outside core screen,,
+2612.26029,Joint Design of Transmit and Pinching Beamforming for Multi-User Wideband Pinching Antenna Systems,Cheating and evaluator exploitation,outside core screen,,
+2612.26061,$C^2$: Content-Aware Token Compression for Efficient Video LLMs,Cheating and evaluator exploitation,outside core screen,,
+2612.26296,Cross-Client Skill Poisoning in Federated Agent Systems,Cheating and evaluator exploitation,outside core screen,,
+2612.26409,Optimal Boolean Rule Sets via Cover-Based Branch-and-Price,Cheating and evaluator exploitation,outside core screen,,
+2612.26522,DELTA: Dense Long-Term Action Anticipation from Procedural Transcripts,Cheating and evaluator exploitation,outside core screen,,
+2612.26595,Alignment Modulo Prompt Baselines: Learning Best-of-$k$ Selection from One Reward Bit,Cheating and evaluator exploitation,outside core screen,,
+2612.26761,HSFL: Efficient and Privacy-Preserving Offloading for Split and Federated Learning in IoT Services,Cheating and evaluator exploitation,outside core screen,,
+2612.26839,General-to-Specific Knowledge Transfer: Modality-Aware On-Policy Distillation for Compact RGB-T Vision-Language Models,Cheating and evaluator exploitation,outside core screen,,
+2612.26858,Control Protocols for Mitigating Covert Malicious Fine-tuning Attacks from Internally Deployed Agents,Cheating and evaluator exploitation,outside core screen,,
+2612.26896,zapOS: A Framework for OS Evolution,Cheating and evaluator exploitation,outside core screen,,
+2612.27096,CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents,Cheating and evaluator exploitation,outside core screen,,
+2612.27102,SimplexFlow: Efficient Quantum Measurements at Scale,Cheating and evaluator exploitation,outside core screen,,
+2612.27806,Loghub-3.0: A Large-Scale SWE-Aligned Observability Benchmark for Agentic Cloud Systems,Cheating and evaluator exploitation,outside core screen,,
+2612.27877,CyberTempt: Measuring Whether Agents Exploit Software Vulnerabilities as Shortcuts on Benign Operational Tasks,Cheating and evaluator exploitation,included,Benchmarking,December 2026 update
+2612.27979,Tracking Evolving Subspaces: Online Low-Rank Recurrent State Compression for Hybrid LLMs,Cheating and evaluator exploitation,outside core screen,,
+2612.28143,Seek Before Fusion: Adaptive Thermal Retrieval for Unaligned RGB-T Salient Object Detection,Cheating and evaluator exploitation,outside core screen,,
+2612.28162,Aero3R: Geo-Visibility-Aware Context Construction for Reliable Large-Scale UAV Reconstruction,Cheating and evaluator exploitation,outside core screen,,
+2612.28191,Diting: Improved Correlated Matching with High Accuracy for Surface Codes,Cheating and evaluator exploitation,outside core screen,,
+2612.28200,ST-ICL: Spatiotemporal In-Context Learning from Demonstrations for Robotic Manipulation,Cheating and evaluator exploitation,outside core screen,,
+2612.28338,Demonstration of Simultaneous Communication and Photonic Computing over Multicore Fiber Links,Cheating and evaluator exploitation,outside core screen,,
+2612.28459,"One Space, Dynamically Many Detectors: OOD and Few-Shot Detection of Adversarial Inputs to VLA Policies, Toward Self-Evolving Robot Defenses",Cheating and evaluator exploitation,outside core screen,,
+2612.28637,Region-of-Interest Warping for Efficient Semantic Segmentation of Driving Scenes,Cheating and evaluator exploitation,outside core screen,,
+2612.28647,Group-Relative Self-Verified Policy Optimization for Label-Free GUI Grounding,Cheating and evaluator exploitation,outside core screen,,
+2612.28674,Algorithm Selection with Graph Neural Networks for the Resource-Constrained Project Scheduling Problem,Cheating and evaluator exploitation,outside core screen,,
+2612.28741,Learning to compile relaxed decision diagrams by optimizing the bound,Cheating and evaluator exploitation,outside core screen,,
+2612.28946,Hallucination Detection in Diffusion Language Models via Sparse Token Informativeness,Cheating and evaluator exploitation,outside core screen,,
+2612.29006,Feature-Based Transfer Learning via Dependence-Adjusted False Negative Control,Cheating and evaluator exploitation,outside core screen,,
+2612.29058,Coherent-core simulation of interacting fermionic dynamics,Cheating and evaluator exploitation,outside core screen,,
+2612.29125,CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels,"Direct terminology, Related behaviors",included,Mitigation,December 2026 update
+2612.29133,Iditarod: What Makes a Good Distributed Trace Representation?,Cheating and evaluator exploitation,outside core screen,,
+2612.29306,PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?,Cheating and evaluator exploitation,outside core screen,,
+2612.29371,The Thermodynamic Value of Prediction with Quantum Memory,Cheating and evaluator exploitation,outside core screen,,
+2612.29393,Benchmarking Embodied Fluid Intelligence,Cheating and evaluator exploitation,outside core screen,,
+2612.29579,"CVDP-Verified: Auditing Verifier Soundness, Automated Harness Repair, and Cross-Family Equivalence Gaps in Hardware LLM Benchmarks",Cheating and evaluator exploitation,included,Benchmarking,December 2026 update
+2612.29929,Learning Beyond the Endpoints: Benchmarking and Learning Transition-State-Informed Reaction Representations,Cheating and evaluator exploitation,outside core screen,,
+2612.29934,AdaBAT: Scene-Adaptive Behavior-Aware Temporal-Visual Modeling for Generalizable Long-Term Viewport Prediction in 360° Videos,Cheating and evaluator exploitation,outside core screen,,
+2612.29963,Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection,Cheating and evaluator exploitation,outside core screen,,
+2612.30148,Scalable Search Heuristics for Inoculation Prompting,"Direct terminology, Related behaviors",included,Mitigation,December 2026 update
+2612.30175,"Improved Lower Bounds on Binary Linear Codes via Graded Construction X, Parity Extensions, and Shared-Check Puncturing",Cheating and evaluator exploitation,outside core screen,,
+2612.30232,TTT-360: Geometry-Guided Test-Time Training for Zero-Shot Panoramic Depth Estimation,Cheating and evaluator exploitation,outside core screen,,
+2612.30328,Robot Design-and-Use Agent: Towards Autonomous Embodied Morphology-Control Co-Design for Modular Manipulators,Cheating and evaluator exploitation,outside core screen,,
+2612.30461,CNS-Adapter: Exploring Cross-View Normal Support in Industrial Anomaly Detection,Cheating and evaluator exploitation,outside core screen,,
+2612.30475,Communication-Efficient Federated Learning via Global Dynamic Projection,Cheating and evaluator exploitation,outside core screen,,
+2612.30583,"DeeperSWE: Same Repository, Deeper Tasks for Coding Agents","Direct terminology, Related behaviors",outside core screen,,
+2612.30606,Information-Enhanced Stackelberg Security Games: A Quantitative Information Flow Approach,Cheating and evaluator exploitation,outside core screen,,
+2612.30689,Quantum Algorithms for Risk-Sensitive Bandits: Matching Upper and Lower Bounds for Quantum CVaR Estimation,Cheating and evaluator exploitation,outside core screen,,
+2612.30904,Beyond the HUD: A Multimodal Pilot Study of Player Immersion in Video Games,Direct terminology,outside core screen,,
+2612.30932,On the Time and Energy Optimality Trade-offs in Zero Vibration Input Shaping Design Problems,Cheating and evaluator exploitation,outside core screen,,
+2612.31144,Certified Taps: Private White-Box Monitoring for Agentic Supply Chains,Cheating and evaluator exploitation,outside core screen,,
